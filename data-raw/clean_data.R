@@ -1,6 +1,11 @@
 library(tidyverse)
+library(readxl)
+library(janitor)
+
 
 # read data ---------------------------------------------------
+raw_data <- read_excel("data-raw/CshastaWaterSamples.xlsx") |>
+  clean_names() |> glimpse()
 
 
 # process/clean data ---------------------------------------------------
