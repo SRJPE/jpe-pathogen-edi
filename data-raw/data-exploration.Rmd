@@ -19,9 +19,17 @@ raw_data <- read_excel("data-raw/CshastaWaterSamples.xlsx") |>
   clean_names() |> 
   glimpse()
 ```
+
+Questions:
+
+- What is the difference between `water_sample_id`, `bottle_id`, `bottle_id_samples_divided` and `sample_name`
+- `bottle_id_samples_divided` has a lot of NA values. Should we not include this field?
+
 **Timeframe**
 
 Date range: 2014 - 2024
+
+Months present: October - May
 
 ### Numeric Variables
 
@@ -86,6 +94,12 @@ raw_data |>
   theme_minimal()
 ```
 
+```{r echo=FALSE}
+ggplot(raw_data, aes(x = spores_l_cs_average)) +
+  geom_histogram() +
+  theme_minimal()
+```
+
 `spores_l_cs_individual`
 
 * `r round(sum(is.na(raw_data$spores_l_cs_individual))/nrow(raw_data), 3) * 100` % of values in the `spores_l_cs_individual` column are NA.
@@ -136,6 +150,12 @@ raw_data |>
   theme_minimal()
 ```
 
+```{r echo=FALSE}
+ggplot(raw_data, aes(x = sample_temperature)) +
+  geom_histogram() +
+  theme_minimal()
+```
+
 `turbidity`
 
 * `r round(sum(is.na(raw_data$turbidity))/nrow(raw_data), 3) * 100` % of values in the `turbidity` column are NA.
@@ -164,12 +184,24 @@ ggplot(raw_data, aes(x = turbidity)) +
 summary(raw_data$low_flow_channel_flows_cfs)
 ```
 
+```{r echo=FALSE}
+ggplot(raw_data, aes(x = low_flow_channel_flows_cfs)) +
+  geom_histogram() +
+  theme_minimal()
+```
+
 `tao`
 
 * `r round(sum(is.na(raw_data$tao))/nrow(raw_data), 3) * 100` % of values in the `tao` column are NA.
 
 ```{r echo=FALSE}
 summary(raw_data$tao)
+```
+
+```{r echo=FALSE}
+ggplot(raw_data, aes(x = tao)) +
+  geom_histogram() +
+  theme_minimal()
 ```
 
 `high_flow_channel_flows_cfs`
@@ -180,6 +212,11 @@ summary(raw_data$tao)
 summary(raw_data$high_flow_channel_flows_cfs)
 ```
 
+```{r echo=FALSE}
+ggplot(raw_data, aes(x = high_flow_channel_flows_cfs)) +
+  geom_histogram() +
+  theme_minimal()
+```
 
 ### Categorical Variables
 
@@ -233,7 +270,7 @@ table(raw_data$comments)
 
 `method`
 
-* `r round(sum(is.na(raw_data$comments))/nrow(raw_data), 3) * 100` % of values in the `comments` column are NA.
+* `r round(sum(is.na(raw_data$method))/nrow(raw_data), 3) * 100` % of values in the `method` column are NA.
 
 ```{r eval=FALSE, include=FALSE}
 sum(is.na(raw_data$method))
@@ -257,5 +294,14 @@ Unique values of study type
 
 ```{r echo=FALSE}
 table(raw_data$study_type)
+```
+
+Method vs study type
+
+```{r echo=FALSE}
+raw_data |> 
+  ggplot(aes(x = study_type, y = method)) +
+  geom_point() +
+  theme_minimal()
 ```
 
