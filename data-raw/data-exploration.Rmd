@@ -20,6 +20,12 @@ raw_data <- read_excel("data-raw/CshastaWaterSamples.xlsx") |>
   glimpse()
 ```
 
+```{r include=FALSE}
+locations <- read_excel("data-raw/Longitudinal_Water_Samples_TableToExcel.xlsx") |>
+  clean_names() |> 
+  glimpse()
+```
+
 Questions:
 
 - What is the difference between `water_sample_id`, `bottle_id`, `bottle_id_samples_divided` and `sample_name`
@@ -217,6 +223,27 @@ ggplot(raw_data, aes(x = high_flow_channel_flows_cfs)) +
   geom_histogram() +
   theme_minimal()
 ```
+
+
+```{r echo=FALSE}
+raw_data |>
+  ggplot(aes(x = sample_date)) +
+  geom_point(aes(y = spores_l_cs_average, color = "spores_l_cs_average")) +
+  geom_point(aes(y = spores_l_cs_individual, color = "spores_l_cs_individual")) +
+  theme_minimal()
+
+# raw_data |> 
+#   ggplot(aes(x = sample_date, y = spores_l_cs_average)) +
+#   geom_point() +
+#   theme_minimal()
+# 
+# raw_data |> 
+#   ggplot(aes(x = sample_date, y = spores_l_cs_individual)) +
+#   geom_point() +
+#   theme_minimal()
+  
+```
+
 
 ### Categorical Variables
 
