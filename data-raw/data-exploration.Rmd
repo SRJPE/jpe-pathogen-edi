@@ -10,23 +10,45 @@ knitr::opts_chunk$set(echo = TRUE, warning = FALSE)
 library(tidyverse)
 library(readxl)
 library(janitor)
-
+library(leaflet)
 ```
 
 ```{r include=FALSE}
 # Read in data
-raw_data <- read_excel("data-raw/CshastaWaterSamples.xlsx") |>
+raw_data <- read_excel("data-raw/CshastaWaterSamples_v2.xlsx") |>
   clean_names() |> 
   glimpse()
 ```
 
 ```{r include=FALSE}
-locations <- read_excel("data-raw/Longitudinal_Water_Samples_TableToExcel.xlsx") |>
-  clean_names() |> 
-  glimpse()
+# locations <- read_excel("data-raw/Longitudinal_Water_Samples_TableToExcel.xlsx") |>
+#   clean_names() |> 
+#   glimpse()
 ```
 
-Questions:
+Questions: #TODO update since col names changed
+
+
+```{r eval=FALSE, include=FALSE}
+# Create a leaflet map
+unique_locations <- raw_data |> 
+  distinct(water_sample_location, unique_locations_water_longitude, unique_locations_water_latitude, site_name) |> 
+  glimpse()
+
+leaflet(unique_locations) |> 
+  addTiles() |> 
+  addCircleMarkers(
+    ~unique_locations_water_longitude, ~unique_locations_water_latitude,
+    popup =  ~paste0("Water Sample Location: ", water_sample_location, "<br>Site Name: ", site_name),
+    radius = 2,
+    # color = ~palette(factor(water_sample_location)),
+    label = ~as.character(water_sample_location),
+    labelOptions = labelOptions(noHide = TRUE, textOnly = TRUE))
+
+# some of the locations have more than 1 name (e.g. eye_24_hr and eye, herringer_24_hr and herringer)
+```
+
+
 
 - What is the difference between `water_sample_id`, `bottle_id`, `bottle_id_samples_divided` and `sample_name`
 - `bottle_id_samples_divided` has a lot of NA values. Should we not include this field?
