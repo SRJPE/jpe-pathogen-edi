@@ -31,6 +31,14 @@ questions:
 - confirm that Gridley RLA, Gridley RRA, Gridley, and Gridley MidA are slightly different, but not the same location
 - could the flow values of 56271 be an error for hfc and lfc? the mean is 4784 
 - what does tao_flow mean?
+- `comments` has a lot of NA values. Should we not include this field?
+- we are assuming that methods 24 Hour Composite and 24 hr Composite are the same
+
+actions done:
+
+- `site_name` - assuming that site_name and water_sample location are the same (removed site_name)
+- unified `method` and `study_type` (e.g assuming the two 24hr composite spellings are the same)
+- removed `comments`
 
 ```{r eval=FALSE, include=FALSE}
 # Create a leaflet map
@@ -50,11 +58,6 @@ leaflet(unique_locations) |>
 
 
 ```
-
-
-
-- `comments` has a lot of NA values. Should we not include this field?
-- we are assuming that methods 24 Hour Composite and 24 hr Composite are the same
 
 **Timeframe**
 

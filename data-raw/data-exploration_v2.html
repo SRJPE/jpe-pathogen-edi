@@ -359,15 +359,23 @@ display: none;
 
 <p>questions:</p>
 <ul>
-<li><p>confirm that Gridley RLA, Gridley RRA, Gridley, and Gridley MidA
-are slightly different, but not the same location</p></li>
-<li><p>could the flow values of 56271 be an error for hfc and lfc? the
-mean is 4784</p></li>
-<li><p>what does tao_flow mean?</p></li>
-<li><p><code>comments</code> has a lot of NA values. Should we not
-include this field?</p></li>
-<li><p>we are assuming that methods 24 Hour Composite and 24 hr
-Composite are the same</p></li>
+<li>confirm that Gridley RLA, Gridley RRA, Gridley, and Gridley MidA are
+slightly different, but not the same location</li>
+<li>could the flow values of 56271 be an error for hfc and lfc? the mean
+is 4784</li>
+<li>what does tao_flow mean?</li>
+<li><code>comments</code> has a lot of NA values. Should we not include
+this field?</li>
+<li>we are assuming that methods 24 Hour Composite and 24 hr Composite
+are the same</li>
+</ul>
+<p>actions done:</p>
+<ul>
+<li><code>site_name</code> - assuming that site_name and water_sample
+location are the same (removed site_name)</li>
+<li>unified <code>method</code> and <code>study_type</code> (e.g
+assuming the two 24hr composite spellings are the same)</li>
+<li>removed <code>comments</code></li>
 </ul>
 <p><strong>Timeframe</strong></p>
 <p>Date range: 2014 - 2024</p>
