@@ -101,6 +101,12 @@ raw_data |>
   glimpse()
 ```
 
+```{r include=FALSE}
+raw_data <- raw_data |> 
+  mutate(sample_date = as.Date(sample_date))
+```
+
+
 `bottle_number`
 
 * `r round(sum(is.na(raw_data$bottle_number))/nrow(raw_data), 3) * 100` % of values in the `bottle_number` column are NA.
