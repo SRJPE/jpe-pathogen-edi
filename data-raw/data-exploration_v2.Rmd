@@ -33,12 +33,15 @@ questions:
 - what does tao_flow mean?
 - `comments` has a lot of NA values. Should we not include this field?
 - we are assuming that methods 24 Hour Composite and 24 hr Composite are the same
+- 57.9% of sample_name are NA. Should we keep it? 
 
 actions done:
 
 - `site_name` - assuming that site_name and water_sample location are the same (removed site_name)
 - unified `method` and `study_type` (e.g assuming the two 24hr composite spellings are the same)
 - removed `comments`
+- 57.9% of sample_name are NA. I removed it 
+- removed `turbidity` since they are all NA's
 
 ```{r eval=FALSE, include=FALSE}
 # Create a leaflet map
@@ -218,6 +221,11 @@ This field is the alphanumeric sample id
 sum(is.na(raw_data$sample_name))
 ```
 
+```{r include=FALSE}
+raw_data <- raw_data |> 
+  select(-sample_name)
+```
+
 `water_sample_location`
 
 * `r round(sum(is.na(raw_data$water_sample_location))/nrow(raw_data), 3) * 100` % of values in the `water_sample_location` column are NA.
@@ -329,12 +337,12 @@ pathogen_data_clean <- pathogen_data |>
   relocate(c(latitude, longitude, river_mile), .after = last_col()) |> 
   relocate(method, .after = water_sample_location) |> 
   relocate(c(study_type, spores_l_cs_average), .after = method) |> 
-  select(-time) |> 
+  select(-time, turbidity) |> 
   glimpse()
 ```
 
 ```{r include=FALSE}
 # save clean data
-# write_csv(pathogen_data_clean, "data/pathogen_data.csv")
+write_csv(pathogen_data_clean, "data/pathogen_data.csv")
 ```
 
