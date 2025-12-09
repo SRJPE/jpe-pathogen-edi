@@ -343,7 +343,7 @@ pathogen_data_clean <- pathogen_data |>
   relocate(c(latitude, longitude, river_mile), .after = last_col()) |> 
   relocate(method, .after = water_sample_location) |> 
   relocate(c(study_type, spores_l_cs_average), .after = method) |> 
-  select(-time, turbidity) |> 
+  select(-time, -turbidity) |> 
   glimpse()
 ```
 
