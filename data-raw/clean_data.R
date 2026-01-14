@@ -25,8 +25,12 @@ pathogen_data_clean <- raw_data |>
   relocate(c(latitude, longitude, river_mile), .after = last_col()) |>
   relocate(method, .after = water_sample_location) |>
   relocate(c(study_type, spores_l_cs_average), .after = method) |>
+  filter(study_type != "myxospore") |> # Alana decided to exclude this
   glimpse()
 
+# TODO there are 43 entries with spores_l_cs_average == NA
+
+
 # write files ---------------------------------------------------
-write_csv(pathogen_data_clean, "data/pathogen_data.csv")
+# write_csv(pathogen_data_clean, "data/pathogen_data.csv")
 
