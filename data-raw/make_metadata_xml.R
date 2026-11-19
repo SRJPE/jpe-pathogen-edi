@@ -5,24 +5,22 @@ library(EML)
 library(readr)
 
 datatable_metadata <-
-  dplyr::tibble(filepath = c("data/file_name.csv",
-                             "data/file_name_2.csv"),
-                attribute_info = c("data-raw/metadata/file_name_metadata.xlsx",
-                                   "data-raw/metadata/file_name_2_metadata.xlsx"),
-                datatable_description = c(),
-                datatable_url = paste0("https://raw.githubusercontent.com/SRJPE/jpe-pathogen-edi/main/data/",
-                                       c()))
+  dplyr::tibble(filepath = c("data/pathogen_data.csv"),
+                attribute_info = c("data-raw/metadata/pathogen_metadata.xlsx"),
+                datatable_description = c("Feather River Pathogen Data"),
+                datatable_url = paste0("https://raw.githubusercontent.com/SRJPE/jpe-pathogen-edi/explore-data/data/",
+                                       c("pathogen_data.csv")))
 
-excel_path <- "data-raw/metadata/.xlsx"
+excel_path <- "data-raw/metadata/feather_river_pathogen_metadata.xlsx"
 sheets <- readxl::excel_sheets(excel_path)
 metadata <- lapply(sheets, function(x) readxl::read_excel(excel_path, sheet = x))
 names(metadata) <- sheets
 
 abstract_docx <- "data-raw/metadata/abstract.docx"
-methods_docx <- "data-raw/metadata/methods.md" # original, bulleted methods are in the .docx file
+methods_docx <- "data-raw/metadata/methods.docx" # original, bulleted methods are in the .docx file
 
-#edi_number <- reserve_edi_id(user_id = Sys.getenv("edi_user_id"), password = Sys.getenv("edi_password"))
-edi_number <- "edi.xxxx" # update
+# edi_number <- reserve_edi_id(user_id = Sys.getenv("edi_user_id"), password = Sys.getenv("edi_password"))
+edi_number <- "edi.2507.1"
 
 dataset <- list() %>%
   add_pub_date() %>%
@@ -38,11 +36,12 @@ dataset <- list() %>%
   add_datatable(datatable_metadata)
 
 # GO through and check on all units
-custom_units <- data.frame(id = c(),
-                           unitType = c(),
-                           parentSI = c(),
-                           multiplierToSI = c(),
-                           description = c())
+custom_units <- data.frame(id = c("bottle number", "decimal degrees", "decimal degrees"),
+                           unitType = c("dimensionless", "dimensionless", "dimensionless"),
+                           parentSI = c(NA, NA, NA),
+                           multiplierToSI = c(NA, NA, NA),
+                           description = c("bottle number", "decimal degrees", "decimal degrees"))
+
 
 
 unitList <- EML::set_unitList(custom_units)

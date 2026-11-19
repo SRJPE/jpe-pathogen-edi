@@ -18,19 +18,14 @@ pathogen_data_clean <- raw_data |>
                                 study_type %in% c("longtitudinal", "Longitudinal") ~ "longitudinal",
                                 TRUE ~ study_type)) |>
   rename(latitude = unique_locations_water_latitude,
-         longitude = unique_locations_water_longitude,
-         lfc_flow = low_flow_channel_flow_cfs,
-         tao_flow = tao_flow_cfs,
-         hfc_flow = high_flow_channel_flow_cfs) |>
+         longitude = unique_locations_water_longitude) |>
   relocate(c(latitude, longitude, river_mile), .after = last_col()) |>
   relocate(method, .after = water_sample_location) |>
   relocate(c(study_type, spores_l_cs_average), .after = method) |>
+  select(-c(low_flow_channel_flow_cfs, high_flow_channel_flow_cfs, tao_flow_cfs)) |>
   filter(study_type != "myxospore") |> # Alana decided to exclude this
   glimpse()
 
-# TODO there are 43 entries with spores_l_cs_average == NA
-
-
 # write files ---------------------------------------------------
-# write_csv(pathogen_data_clean, "data/pathogen_data.csv")
+write_csv(pathogen_data_clean, "data/pathogen_data.csv")
 

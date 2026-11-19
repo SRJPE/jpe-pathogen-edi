@@ -1,0 +1,417 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:stmml="http://www.xml-cml.org/schema/stmml-1.2" packageId="edi.2507.1" system="EDI" xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://eml.ecoinformatics.org/eml-2.2.0/eml.xsd">
+  <access authSystem="https://pasta.edirepository.org/authentication" order="allowFirst" scope="document">
+    <allow>
+      <principal>public</principal>
+      <permission>read</permission>
+    </allow>
+    <allow>
+      <principal>cvpia</principal>
+      <permission>write</permission>
+    </allow>
+  </access>
+  <dataset>
+    <shortName>Pathogen Data</shortName>
+    <title>Feather River Pathogen Data</title>
+    <creator>
+      <individualName>
+        <givenName>Teresa</givenName>
+        <surName>Urrutia</surName>
+      </individualName>
+      <organizationName>U.S Fish and Wildlife Service</organizationName>
+      <electronicMailAddress>teresa_urrutia@fws.gov</electronicMailAddress>
+    </creator>
+    <associatedParty>
+      <individualName>
+        <givenName>Samuel</givenName>
+        <surName>Provins</surName>
+      </individualName>
+      <organizationName>U.S Fish and Wildlife Service</organizationName>
+      <electronicMailAddress>samuel_provins@fws.gov</electronicMailAddress>
+      <role>principal investigator</role>
+    </associatedParty>
+    <pubDate>2026-11-19</pubDate>
+    <abstract>
+      <para>
+    The California Department of Water Resources (DWR) collects water
+    samples to measure concentrations of Ceratonova shasta (C. shasta)
+    spores in the Feather River. Samples were collected from March 2014
+    through April 2024 at different locations between river miles 0.5
+    and 65. Samples were collected as grab samples, 24-hour composite
+    samples, and beach seine samples under four study types (index,
+    longitudinal, sentinel, and beach seine). Water samples were
+    filtered at the laboratory and analyzed by eDNA methods at Oregon
+    State University (OSU); each record reports the average spores per
+    liter of three replicate samples, along with sample date, bottle
+    number, location, method, study type, sample temperature, latitude,
+    longitude, and river mile.
+  </para>
+    </abstract>
+    <keywordSet>
+      <keyword>feather river</keyword>
+      <keyword>pathogen</keyword>
+      <keyword>SRJPE</keyword>
+    </keywordSet>
+    <intellectualRights>
+      <para>This information is released under the Creative Commons license - Attribution - CC BY (https://creativecommons.org/licenses/by/4.0/). The consumer of these data ("Data User" herein) is required to cite it appropriately in any publication that results from its use. The Data User should realize that these data may be actively used by others for ongoing research and that coordination may be necessary to prevent duplicate publication. The Data User is urged to contact the authors of these data if any questions about methodology or results occur. Where appropriate, the Data User is encouraged to consider collaboration or co-authorship with the authors. The Data User should realize that misinterpretation of data may occur if used out of context of the original study. While substantial efforts are made to ensure the accuracy of data and associated documentation, complete accuracy of data sets cannot be guaranteed. All data are made available "as is." The Data User should be aware, however, that data are updated periodically and it is the responsibility of the Data User to check for new versions of the data. The data authors and the repository where these data were obtained shall not be liable for damages resulting from any use or misinterpretation of the data. Thank you.</para>
+    </intellectualRights>
+    <licensed>
+      <licenseName>Creative Commons Attribution 4.0 International</licenseName>
+      <url>https://spdx.org/licenses/CC-BY-4.0.html</url>
+      <identifier>CC-BY-4.0</identifier>
+    </licensed>
+    <coverage>
+      <geographicCoverage>
+        <geographicDescription>Feather River</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-121.6417</westBoundingCoordinate>
+          <eastBoundingCoordinate>-121.5782</eastBoundingCoordinate>
+          <northBoundingCoordinate>38.784</northBoundingCoordinate>
+          <southBoundingCoordinate>39.5049</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <temporalCoverage>
+        <rangeOfDates>
+          <beginDate>
+            <calendarDate>2015-01-28</calendarDate>
+          </beginDate>
+          <endDate>
+            <calendarDate>2024-04-29</calendarDate>
+          </endDate>
+        </rangeOfDates>
+      </temporalCoverage>
+    </coverage>
+    <maintenance>
+      <description>ongoing</description>
+      <maintenanceUpdateFrequency>annually</maintenanceUpdateFrequency>
+    </maintenance>
+    <contact>
+      <individualName>
+        <givenName>Teresa</givenName>
+        <surName>Urrutia</surName>
+      </individualName>
+      <organizationName>U.S Fish and Wildlife Service</organizationName>
+      <electronicMailAddress>teresa_urrutia@fws.gov</electronicMailAddress>
+    </contact>
+    <methods>
+      <methodStep>
+        <description>
+          <para>
+    Study Types (Index, longitudinal, sentinel, beach seine)
+  </para>
+          <para>&lt;emphasis role="strong"&gt;Index&lt;/emphasis&gt;</para>
+          <para> samples are collected at
+    set locations where sampling is conducted routinely and regularly
+    for monitoring purposes.
+  </para>
+          <para>
+    Method(s): Composite, grab or seine
+  </para>
+          <para>&lt;emphasis role="strong"&gt;Longitudinal&lt;/emphasis&gt;</para>
+          <para> samples are
+    collected during the study period, starting at the most downstream
+    location and working upstream on the same day.
+  </para>
+          <para>
+    Method(s): composite or grab
+  </para>
+          <para>&lt;emphasis role="strong"&gt;Sentinel&lt;/emphasis&gt;</para>
+          <para> samples indicate that
+    water samples were collected at locations where sentinel fish were
+    placed. Water samples were usually collected at the time sentinel
+    fish were deployed and again when they were removed from the river.
+    Samples may also have been collected during the sentinel holding
+    period.
+  </para>
+          <para>
+    Method(s): grab
+  </para>
+          <para>&lt;emphasis role="strong"&gt;Beach seine&lt;/emphasis&gt;</para>
+          <para> sampling occurs
+    during fish surveys in which fish are collected for histology and
+    qPCR analysis, and water samples are collected from the same
+    location. Fish are usually collected from rotary screw traps while a
+    24-hour composite water sampler is running. When traps are not
+    fishing due to high flows or other issues, a crew conducts beach
+    seining for juvenile salmon and collects grab samples for filtration
+    and analysis. Targeted fish, usually spring-run Chinook released
+    from the Feather River Fish Hatchery downstream, have also been
+    sampled, with grab water samples collected concurrently. Release
+    dates and exposure duration in the system are known to assess
+    infection levels.
+  </para>
+          <para>
+    Method(s): grab or seine
+  </para>
+          <para>
+    Methods (grab, seine, 24 hr composite)
+  </para>
+          <para>&lt;emphasis role="strong"&gt;Grab&lt;/emphasis&gt;</para>
+          <para> and
+    </para>
+          <para>&lt;emphasis role="strong"&gt;composite&lt;/emphasis&gt;</para>
+          <para> water samples were
+    collected using standardized methods. Grab samples were collected
+    using a 5-gallon bucket tossed into the river, avoiding eddies and
+    stagnant water. The bucket was used to collect three replicate
+    one-liter samples, which were filtered at the laboratory. Grab
+    samples provide an estimate of spore concentrations at the time of
+    collection. </para>
+          <para> samples
+    are considered grab samples and indicate that fish were also
+    collected for histology and qPCR analysis. Seine sampling is used
+    when traps are unable to fish.
+  </para>
+          <para>
+    Composite samples were collected over a 24-hour period using an ISCO
+    sampler. Six hundred milliliters of water were drawn hourly into a
+    large container. Three replicate samples were collected from the
+    composite container and filtered at the laboratory. Composite
+    samples provide a better representation of spore concentrations over
+    time.
+  </para>
+          <para>
+    At each sampling location, four one-liter water sample bottles were
+    collected. At the laboratory, three of the four samples were
+    filtered and sent to OSU for eDNA analysis. The spores-per-liter
+    result for each site was calculated as the average of three
+    replicate samples. Actinospore concentrations in the water include
+    survivable, disease-causing, and lethal levels. Monitoring was
+    conducted at multiple locations throughout the river to identify
+    areas of concern.
+  </para>
+          <para>
+    Sample bottles without a listed bottle number indicate that the data
+    sheets sent to OSU did not include that information. Filter paper
+    vials are labeled and allow samples to be tracked to their
+    collection location. The missing bottle numbers reflect a data entry
+    omission rather than a sampling issue.
+  </para>
+        </description>
+      </methodStep>
+    </methods>
+    <project>
+      <title>Feather River Pathogen Data</title>
+      <personnel>
+        <individualName>
+          <givenName>Teresa</givenName>
+          <surName>Urrutia</surName>
+        </individualName>
+        <organizationName>U.S Fish and Wildlife Service</organizationName>
+        <electronicMailAddress>teresa_urrutia@fws.gov</electronicMailAddress>
+        <role>Project Lead</role>
+      </personnel>
+    </project>
+    <dataTable>
+      <entityName>pathogen_data.csv</entityName>
+      <entityDescription>Feather River Pathogen Data</entityDescription>
+      <physical>
+        <objectName>pathogen_data.csv</objectName>
+        <size unit="bytes">14</size>
+        <authentication method="MD5">3be7b8b182ccd96e48989b4e57311193</authentication>
+        <dataFormat>
+          <textFormat>
+            <numHeaderLines>1</numHeaderLines>
+            <recordDelimiter>\n</recordDelimiter>
+            <attributeOrientation>column</attributeOrientation>
+            <simpleDelimited>
+              <fieldDelimiter>,</fieldDelimiter>
+            </simpleDelimited>
+          </textFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://raw.githubusercontent.com/SRJPE/jpe-pathogen-edi/explore-data/data/pathogen_data.csv</url>
+          </online>
+        </distribution>
+      </physical>
+      <attributeList>
+        <attribute>
+          <attributeName>sample_date</attributeName>
+          <attributeLabel>pathogen</attributeLabel>
+          <attributeDefinition>Date on which water sample was collected.</attributeDefinition>
+          <measurementScale>
+            <dateTime>
+              <formatString>YYYY-MM-DD</formatString>
+              <dateTimeDomain>
+                <bounds>
+                  <minimum exclusive="false">42032</minimum>
+                  <maximum exclusive="false">45411</maximum>
+                </bounds>
+              </dateTimeDomain>
+            </dateTime>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>bottle_number</attributeName>
+          <attributeLabel>pathogen</attributeLabel>
+          <attributeDefinition>Unique identifier assigned to each sample bottle</attributeDefinition>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <customUnit>bottle number</customUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+                <bounds>
+                  <minimum exclusive="false">1</minimum>
+                  <maximum exclusive="false">309</maximum>
+                </bounds>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>water_sample_location</attributeName>
+          <attributeLabel>pathogen</attributeLabel>
+          <attributeDefinition>Name of the location where the water sample was collected</attributeDefinition>
+          <measurementScale>
+            <ordinal>
+              <nonNumericDomain>
+                <textDomain>
+                  <definition>Name of the location where the water sample was collected</definition>
+                </textDomain>
+              </nonNumericDomain>
+            </ordinal>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>method</attributeName>
+          <attributeLabel>pathogen</attributeLabel>
+          <attributeDefinition>Method used to collect the water sample. Levels(grab, seine, 24 hour composite)</attributeDefinition>
+          <measurementScale>
+            <ordinal>
+              <nonNumericDomain>
+                <textDomain>
+                  <definition>Method used to collect the water sample. Levels(grab, seine, 24 hour composite)</definition>
+                </textDomain>
+              </nonNumericDomain>
+            </ordinal>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>study_type</attributeName>
+          <attributeLabel>pathogen</attributeLabel>
+          <attributeDefinition>Type or name of the study under which the sample was collected. Levels(index, longitudinal, sentinel, beach seine)</attributeDefinition>
+          <measurementScale>
+            <ordinal>
+              <nonNumericDomain>
+                <textDomain>
+                  <definition>Type or name of the study under which the sample was collected. Levels(index, longitudinal, sentinel, beach seine)</definition>
+                </textDomain>
+              </nonNumericDomain>
+            </ordinal>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>spores_l_cs_average</attributeName>
+          <attributeLabel>pathogen</attributeLabel>
+          <attributeDefinition>Average concentration of spores per liter measured during fish pathogen testing</attributeDefinition>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>liter</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+                <bounds>
+                  <minimum exclusive="false">0</minimum>
+                  <maximum exclusive="false">360.3</maximum>
+                </bounds>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>sample_temperature</attributeName>
+          <attributeLabel>pathogen</attributeLabel>
+          <attributeDefinition>Water temperature of the sample</attributeDefinition>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>celsius</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+                <bounds>
+                  <minimum exclusive="false">8</minimum>
+                  <maximum exclusive="false">21</maximum>
+                </bounds>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>latitude</attributeName>
+          <attributeLabel>pathogen</attributeLabel>
+          <attributeDefinition>Latitude coordinate of the sampling location (decimal degrees)</attributeDefinition>
+          <measurementScale>
+            <interval>
+              <unit>
+                <customUnit>decimal degrees</customUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+                <bounds>
+                  <minimum exclusive="false">38.783990000000003</minimum>
+                  <maximum exclusive="false">39.504899999999999</maximum>
+                </bounds>
+              </numericDomain>
+            </interval>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>longitude</attributeName>
+          <attributeLabel>pathogen</attributeLabel>
+          <attributeDefinition>Longitude coordinate of the sampling location (decimal degrees)</attributeDefinition>
+          <measurementScale>
+            <interval>
+              <unit>
+                <customUnit>decimal degrees</customUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+                <bounds>
+                  <minimum exclusive="false">-121.6417</minimum>
+                  <maximum exclusive="false">-121.5782</maximum>
+                </bounds>
+              </numericDomain>
+            </interval>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>river_mile</attributeName>
+          <attributeLabel>pathogen</attributeLabel>
+          <attributeDefinition>River mile corresponding to the water sampling location</attributeDefinition>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>mile</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+                <bounds>
+                  <minimum exclusive="false">0.5</minimum>
+                  <maximum exclusive="false">65</maximum>
+                </bounds>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+        </attribute>
+      </attributeList>
+      <numberOfRecords>1864</numberOfRecords>
+    </dataTable>
+  </dataset>
+  <additionalMetadata>
+    <metadata>
+      <unitList>
+        <unit id="bottle number" name="bottle number" unitType="dimensionless">
+          <description>bottle number</description>
+        </unit>
+        <unit id="decimal degrees" name="decimal degrees" unitType="dimensionless">
+          <description>decimal degrees</description>
+        </unit>
+      </unitList>
+    </metadata>
+  </additionalMetadata>
+</eml:eml>
