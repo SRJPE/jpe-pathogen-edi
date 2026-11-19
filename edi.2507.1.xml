@@ -15,21 +15,12 @@
     <title>Feather River Pathogen Data</title>
     <creator>
       <individualName>
-        <givenName>Teresa</givenName>
-        <surName>Urrutia</surName>
+        <givenName>Alana</givenName>
+        <surName>Imrie</surName>
       </individualName>
-      <organizationName>U.S Fish and Wildlife Service</organizationName>
-      <electronicMailAddress>teresa_urrutia@fws.gov</electronicMailAddress>
+      <organizationName>DWR DISE</organizationName>
+      <electronicMailAddress>AImrie@psmfc.org</electronicMailAddress>
     </creator>
-    <associatedParty>
-      <individualName>
-        <givenName>Samuel</givenName>
-        <surName>Provins</surName>
-      </individualName>
-      <organizationName>U.S Fish and Wildlife Service</organizationName>
-      <electronicMailAddress>samuel_provins@fws.gov</electronicMailAddress>
-      <role>principal investigator</role>
-    </associatedParty>
     <pubDate>2026-11-19</pubDate>
     <abstract>
       <para>
@@ -87,11 +78,11 @@
     </maintenance>
     <contact>
       <individualName>
-        <givenName>Teresa</givenName>
-        <surName>Urrutia</surName>
+        <givenName>Alana</givenName>
+        <surName>Imrie</surName>
       </individualName>
-      <organizationName>U.S Fish and Wildlife Service</organizationName>
-      <electronicMailAddress>teresa_urrutia@fws.gov</electronicMailAddress>
+      <organizationName>DWR DISE</organizationName>
+      <electronicMailAddress>AImrie@psmfc.org</electronicMailAddress>
     </contact>
     <methods>
       <methodStep>
@@ -194,11 +185,11 @@
       <title>Feather River Pathogen Data</title>
       <personnel>
         <individualName>
-          <givenName>Teresa</givenName>
-          <surName>Urrutia</surName>
+          <givenName>Alana</givenName>
+          <surName>Imrie</surName>
         </individualName>
-        <organizationName>U.S Fish and Wildlife Service</organizationName>
-        <electronicMailAddress>teresa_urrutia@fws.gov</electronicMailAddress>
+        <organizationName>DWR DISE</organizationName>
+        <electronicMailAddress>AImrie@psmfc.org</electronicMailAddress>
         <role>Project Lead</role>
       </personnel>
     </project>
