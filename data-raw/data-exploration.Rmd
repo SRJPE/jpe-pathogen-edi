@@ -1,0 +1,356 @@
+---
+title: "JPE Pathogen Data - Data Exploration"
+author: "Badhia Yunes Katz"
+date: "`r Sys.Date()`"
+output: html_document
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE, warning = FALSE)
+library(tidyverse)
+library(readxl)
+library(janitor)
+library(leaflet)
+```
+
+```{r include=FALSE}
+# Read in data
+raw_data <- read_excel("data-raw/CshastaWaterSamples_v2.xlsx") |>
+  clean_names() |> 
+  glimpse()
+```
+
+```{r include=FALSE}
+# locations <- read_excel("data-raw/Longitudinal_Water_Samples_TableToExcel.xlsx") |>
+#   clean_names() |> 
+#   glimpse()
+```
+
+Questions: #TODO update since col names changed
+
+
+```{r eval=FALSE, include=FALSE}
+# Create a leaflet map
+unique_locations <- raw_data |> 
+  distinct(water_sample_location, unique_locations_water_longitude, unique_locations_water_latitude, site_name) |> 
+  glimpse()
+
+leaflet(unique_locations) |> 
+  addTiles() |> 
+  addCircleMarkers(
+    ~unique_locations_water_longitude, ~unique_locations_water_latitude,
+    popup =  ~paste0("Water Sample Location: ", water_sample_location, "<br>Site Name: ", site_name),
+    radius = 2,
+    # color = ~palette(factor(water_sample_location)),
+    label = ~as.character(water_sample_location),
+    labelOptions = labelOptions(noHide = TRUE, textOnly = TRUE))
+
+# some of the locations have more than 1 name (e.g. eye_24_hr and eye, herringer_24_hr and herringer)
+```
+
+
+
+- What is the difference between `water_sample_id`, `bottle_id`, `bottle_id_samples_divided` and `sample_name`
+- `bottle_id_samples_divided` has a lot of NA values. Should we not include this field?
+
+**Timeframe**
+
+Date range: 2014 - 2024
+
+Months present: October - May
+
+### Numeric Variables
+
+```{r echo=FALSE}
+# Filter clean data to show only numeric variables 
+raw_data |>  select_if(is.numeric) |> colnames()
+```
+
+`sample_date`
+
+* `r round(sum(is.na(raw_data$sample_date))/nrow(raw_data), 3) * 100` % of values in the `sample_date` column are NA.
+
+```{r include=FALSE}
+range(raw_data$sample_date)
+```
+
+Unique years in data
+
+```{r echo=FALSE}
+raw_data |> 
+  mutate(year = year(sample_date)) |> 
+  distinct(year) |> 
+  glimpse()
+```
+
+Unique months in data - October to May 
+
+```{r echo=FALSE}
+raw_data |> 
+  mutate(month = month(sample_date)) |> 
+  distinct(month) |> 
+  glimpse()
+```
+
+`water_sample_id`
+
+* `r round(sum(is.na(raw_data$water_sample_id))/nrow(raw_data), 3) * 100` % of values in the `water_sample_id` column are NA.
+
+```{r include=FALSE}
+sum(is.na(raw_data$water_sample_id))
+```
+
+`bottle_id`
+
+* `r round(sum(is.na(raw_data$bottle_id))/nrow(raw_data), 3) * 100` % of values in the `bottle_id` column are NA.
+
+```{r include=FALSE}
+sum(is.na(raw_data$bottle_id))
+```
+
+`spores_l_cs_average`
+
+* `r round(sum(is.na(raw_data$spores_l_cs_average))/nrow(raw_data), 3) * 100` % of values in the `spores_l_cs_average` column are NA.
+
+```{r echo=FALSE}
+summary(raw_data$spores_l_cs_average)
+
+# wondering why 2016 is much higher
+raw_data |> 
+  ggplot(aes(x = sample_date, y = spores_l_cs_average)) +
+  geom_col() +
+  theme_minimal()
+```
+
+```{r echo=FALSE}
+ggplot(raw_data, aes(x = spores_l_cs_average)) +
+  geom_histogram() +
+  theme_minimal()
+```
+
+`spores_l_cs_individual`
+
+* `r round(sum(is.na(raw_data$spores_l_cs_individual))/nrow(raw_data), 3) * 100` % of values in the `spores_l_cs_individual` column are NA.
+
+```{r echo=FALSE}
+summary(raw_data$spores_l_cs_individual)
+
+# it looks like there is only data for 2022 and 2023
+raw_data |> 
+  ggplot(aes(x = sample_date, y = spores_l_cs_individual)) +
+  geom_line() +
+  theme_minimal()
+```
+
+```{r echo=FALSE}
+# raw_data |> mutate(year = year(sample_date)) |> 
+#   filter(year %in% c("2014","2015", "2016", "2017", "2018", "2019", "2020", "2021" )) |> 
+#   ggplot(aes(x = sample_date, y = spores_l_cs_individual)) +
+#   geom_col() +
+#   facet_wrap(~ year(sample_date), scales = "free") +
+#   theme_minimal()
+
+raw_data |> mutate(year = year(sample_date)) |> 
+  filter(year %in% c("2021", "2022", "2023", "2024")) |> 
+  ggplot(aes(x = sample_date, y = spores_l_cs_individual)) +
+  geom_col() +
+  # facet_wrap(~ year(sample_date), scales = "free") +
+  theme_minimal()
+```
+ 
+```{r echo=FALSE}
+ggplot(raw_data, aes(x = spores_l_cs_individual)) +
+  geom_histogram() +
+  theme_minimal()
+```
+
+
+`sample_temperature`
+
+* `r round(sum(is.na(raw_data$sample_temperature))/nrow(raw_data), 3) * 100` % of values in the `sample_temperature` column are NA.
+
+```{r echo=FALSE}
+summary(raw_data$sample_temperature)
+
+raw_data |> 
+  ggplot(aes(x = sample_date, y = sample_temperature)) +
+  geom_col() +
+  theme_minimal()
+```
+
+```{r echo=FALSE}
+ggplot(raw_data, aes(x = sample_temperature)) +
+  geom_histogram() +
+  theme_minimal()
+```
+
+`turbidity`
+
+* `r round(sum(is.na(raw_data$turbidity))/nrow(raw_data), 3) * 100` % of values in the `turbidity` column are NA.
+
+```{r echo=FALSE}
+summary(raw_data$turbidity)
+
+raw_data |> 
+  ggplot(aes(x = sample_date, y = turbidity)) +
+  geom_col() +
+  theme_minimal()
+```
+
+```{r echo=FALSE}
+ggplot(raw_data, aes(x = turbidity)) +
+  geom_histogram() +
+  theme_minimal()
+```
+
+
+`low_flow_channel_flows_cfs`
+
+* `r round(sum(is.na(raw_data$low_flow_channel_flows_cfs))/nrow(raw_data), 3) * 100` % of values in the `low_flow_channel_flows_cfs` column are NA.
+
+```{r echo=FALSE}
+summary(raw_data$low_flow_channel_flows_cfs)
+```
+
+```{r echo=FALSE}
+ggplot(raw_data, aes(x = low_flow_channel_flows_cfs)) +
+  geom_histogram() +
+  theme_minimal()
+```
+
+`tao`
+
+* `r round(sum(is.na(raw_data$tao))/nrow(raw_data), 3) * 100` % of values in the `tao` column are NA.
+
+```{r echo=FALSE}
+summary(raw_data$tao)
+```
+
+```{r echo=FALSE}
+ggplot(raw_data, aes(x = tao)) +
+  geom_histogram() +
+  theme_minimal()
+```
+
+`high_flow_channel_flows_cfs`
+
+* `r round(sum(is.na(raw_data$high_flow_channel_flows_cfs))/nrow(raw_data), 3) * 100` % of values in the `high_flow_channel_flows_cfs` column are NA.
+
+```{r echo=FALSE}
+summary(raw_data$high_flow_channel_flows_cfs)
+```
+
+```{r echo=FALSE}
+ggplot(raw_data, aes(x = high_flow_channel_flows_cfs)) +
+  geom_histogram() +
+  theme_minimal()
+```
+
+
+```{r echo=FALSE}
+raw_data |>
+  ggplot(aes(x = sample_date)) +
+  geom_point(aes(y = spores_l_cs_average, color = "spores_l_cs_average")) +
+  geom_point(aes(y = spores_l_cs_individual, color = "spores_l_cs_individual")) +
+  theme_minimal()
+
+# raw_data |> 
+#   ggplot(aes(x = sample_date, y = spores_l_cs_average)) +
+#   geom_point() +
+#   theme_minimal()
+# 
+# raw_data |> 
+#   ggplot(aes(x = sample_date, y = spores_l_cs_individual)) +
+#   geom_point() +
+#   theme_minimal()
+  
+```
+
+
+### Categorical Variables
+
+```{r echo=FALSE}
+# Filter clean data to show only character variables 
+raw_data |>  select_if(is.character) |> colnames()
+```
+
+
+`sample_name`
+
+* `r round(sum(is.na(raw_data$sample_name))/nrow(raw_data), 3) * 100` % of values in the `sample_name` column are NA.
+
+This field is the alphanumeric sample id
+
+```{r eval=FALSE, include=FALSE}
+sum(is.na(raw_data$sample_name))
+```
+
+`bottle_id_samples_divided`
+
+* `r round(sum(is.na(raw_data$bottle_id_samples_divided))/nrow(raw_data), 3) * 100` % of values in the `bottle_id_samples_divided` column are NA.
+
+- Not sure on the meaning of this field
+
+```{r eval=FALSE, include=FALSE}
+sum(is.na(raw_data$bottle_id_samples_divided))
+```
+
+`water_sample_location`
+
+* `r round(sum(is.na(raw_data$water_sample_location))/nrow(raw_data), 3) * 100` % of values in the `water_sample_location` column are NA.
+
+```{r eval=FALSE, include=FALSE}
+sum(is.na(raw_data$water_sample_location))
+```
+
+```{r echo=FALSE}
+table(raw_data$water_sample_location)
+```
+
+`comments`
+
+* `r round(sum(is.na(raw_data$comments))/nrow(raw_data), 3) * 100` % of values in the `comments` column are NA.
+
+```{r eval=FALSE, include=FALSE}
+sum(is.na(raw_data$comments))
+
+table(raw_data$comments)
+```
+
+`method`
+
+* `r round(sum(is.na(raw_data$method))/nrow(raw_data), 3) * 100` % of values in the `method` column are NA.
+
+```{r eval=FALSE, include=FALSE}
+sum(is.na(raw_data$method))
+```
+
+Unique values of method 
+
+```{r echo=FALSE}
+table(raw_data$method)
+```
+
+`study_type`
+
+* `r round(sum(is.na(raw_data$study_type))/nrow(raw_data), 3) * 100` % of values in the `study_type` column are NA.
+
+```{r eval=FALSE, include=FALSE}
+sum(is.na(raw_data$study_type))
+```
+
+Unique values of study type 
+
+```{r echo=FALSE}
+table(raw_data$study_type)
+```
+
+Method vs study type
+
+```{r echo=FALSE}
+raw_data |> 
+  ggplot(aes(x = study_type, y = method)) +
+  geom_point() +
+  theme_minimal()
+```
+

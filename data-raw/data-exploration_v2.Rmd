@@ -1,0 +1,354 @@
+---
+title: "JPE Pathogen Data - Data Exploration"
+author: "Badhia Yunes Katz"
+date: "`r Sys.Date()`"
+output: html_document
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE, warning = FALSE)
+library(tidyverse)
+library(readxl)
+library(janitor)
+library(leaflet)
+```
+
+```{r include=FALSE}
+# Read in data
+raw_data <- read_excel("data-raw/CshastaWaterSamples_v2.xlsx") |>
+  clean_names() |> 
+  glimpse()
+```
+
+```{r include=FALSE}
+# locations <- read_excel("data-raw/Longitudinal_Water_Samples_TableToExcel.xlsx") |>
+#   clean_names() |> 
+#   glimpse()
+```
+
+questions: 
+
+- confirm that Gridley RLA, Gridley RRA, Gridley, and Gridley MidA are slightly different, but not the same location
+- could the flow values of 56271 be an error for hfc and lfc? the mean is 4784 
+- what does tao_flow mean?
+- `comments` has a lot of NA values. Should we not include this field?
+- we are assuming that methods 24 Hour Composite and 24 hr Composite are the same
+- 57.9% of sample_name are NA. Should we keep it? 
+
+actions done:
+
+- `site_name` - assuming that site_name and water_sample location are the same (removed site_name)
+- unified `method` and `study_type` (e.g assuming the two 24hr composite spellings are the same)
+- removed `comments`
+- 57.9% of sample_name are NA. I removed it 
+- removed `turbidity` since they are all NA's
+
+```{r eval=FALSE, include=FALSE}
+# Create a leaflet map
+unique_locations <- raw_data |> 
+  distinct(water_sample_location, unique_locations_water_longitude, unique_locations_water_latitude, site_name) |> 
+  glimpse()
+
+leaflet(unique_locations) |> 
+  addTiles() |> 
+  addCircleMarkers(
+    ~unique_locations_water_longitude, ~unique_locations_water_latitude,
+    popup =  ~paste0("Water Sample Location: ", water_sample_location, "<br>Site Name: ", site_name),
+    radius = 2,
+    # color = ~palette(factor(water_sample_location)),
+    label = ~as.character(water_sample_location),
+    labelOptions = labelOptions(noHide = TRUE, textOnly = TRUE))
+
+
+```
+
+**Timeframe**
+
+Date range: 2014 - 2024
+
+Months present: October - May
+
+### Numeric Variables
+
+```{r echo=FALSE}
+# Filter clean data to show only numeric variables 
+raw_data |>  select_if(is.numeric) |> colnames()
+```
+
+`sample_date`
+
+* `r round(sum(is.na(raw_data$sample_date))/nrow(raw_data), 3) * 100` % of values in the `sample_date` column are NA.
+
+```{r include=FALSE}
+range(raw_data$sample_date)
+```
+
+Unique years in data
+
+```{r echo=FALSE}
+raw_data |> 
+  mutate(year = year(sample_date)) |> 
+  distinct(year) |> 
+  glimpse()
+```
+
+Unique months in data - October to May 
+
+```{r echo=FALSE}
+raw_data |> 
+  mutate(month = month(sample_date)) |> 
+  distinct(month) |> 
+  glimpse()
+```
+
+```{r include=FALSE}
+raw_data <- raw_data |> 
+  mutate(sample_date = as.Date(sample_date))
+```
+
+
+`bottle_number`
+
+* `r round(sum(is.na(raw_data$bottle_number))/nrow(raw_data), 3) * 100` % of values in the `bottle_number` column are NA.
+
+```{r include=FALSE}
+sum(is.na(raw_data$bottle_number))
+```
+
+`spores_l_cs_average`
+
+* `r round(sum(is.na(raw_data$spores_l_cs_average))/nrow(raw_data), 3) * 100` % of values in the `spores_l_cs_average` column are NA.
+
+```{r echo=FALSE}
+summary(raw_data$spores_l_cs_average)
+
+# wondering why 2016 is much higher
+raw_data |> 
+  ggplot(aes(x = sample_date, y = spores_l_cs_average)) +
+  geom_point() +
+  theme_minimal()
+```
+
+```{r echo=FALSE}
+ggplot(raw_data, aes(x = spores_l_cs_average)) +
+  geom_histogram() +
+  theme_minimal()
+```
+
+
+`sample_temperature`
+
+* `r round(sum(is.na(raw_data$sample_temperature))/nrow(raw_data), 3) * 100` % of values in the `sample_temperature` column are NA.
+
+```{r echo=FALSE}
+summary(raw_data$sample_temperature)
+```
+
+```{r echo=FALSE}
+ggplot(raw_data, aes(x = sample_date, y = sample_temperature)) +
+  geom_point() +
+  theme_minimal()
+```
+
+`low_flow_channel_flow_cfs`
+
+* `r round(sum(is.na(raw_data$low_flow_channel_flow_cfs))/nrow(raw_data), 3) * 100` % of values in the `low_flow_channel_flow_cfs` column are NA.
+
+```{r echo=FALSE}
+summary(raw_data$low_flow_channel_flow_cfs)
+
+raw_data |> 
+  ggplot(aes(x = sample_date, y = low_flow_channel_flow_cfs)) +
+  geom_point() +
+  theme_minimal()
+```
+
+```{r echo=FALSE}
+ggplot(raw_data, aes(x = low_flow_channel_flow_cfs)) +
+  geom_histogram() +
+  theme_minimal()
+```
+
+
+`high_flow_channel_flow_cfs`
+
+* `r round(sum(is.na(raw_data$high_flow_channel_flow_cfs))/nrow(raw_data), 3) * 100` % of values in the `high_flow_channel_flow_cfs` column are NA.
+
+```{r echo=FALSE}
+summary(raw_data$high_flow_channel_flow_cfs)
+
+raw_data |> 
+  ggplot(aes(x = sample_date, y = high_flow_channel_flow_cfs)) +
+  geom_point() +
+  theme_minimal()
+```
+
+
+```{r echo=FALSE}
+ggplot(raw_data, aes(x = high_flow_channel_flow_cfs)) +
+  geom_histogram() +
+  theme_minimal()
+```
+
+`tao_flow_cfs`
+
+* `r round(sum(is.na(raw_data$tao_flow_cfs))/nrow(raw_data), 3) * 100` % of values in the `tao_flow_cfs` column are NA.
+
+```{r echo=FALSE}
+summary(raw_data$tao_flow_cfs)
+
+raw_data |> 
+  ggplot(aes(x = sample_date, y = tao_flow_cfs)) +
+  geom_point() +
+  theme_minimal()
+```
+
+```{r echo=FALSE}
+ggplot(raw_data, aes(x = tao_flow_cfs)) +
+  geom_histogram() +
+  theme_minimal()
+```
+
+### Categorical Variables
+
+```{r echo=FALSE}
+# Filter clean data to show only character variables 
+raw_data |>  select_if(is.character) |> colnames()
+```
+
+
+`sample_name`
+
+* `r round(sum(is.na(raw_data$sample_name))/nrow(raw_data), 3) * 100` % of values in the `sample_name` column are NA.
+
+This field is the alphanumeric sample id
+
+```{r eval=FALSE, include=FALSE}
+sum(is.na(raw_data$sample_name))
+```
+
+```{r include=FALSE}
+raw_data <- raw_data |> 
+  select(-sample_name)
+```
+
+`water_sample_location`
+
+* `r round(sum(is.na(raw_data$water_sample_location))/nrow(raw_data), 3) * 100` % of values in the `water_sample_location` column are NA.
+
+
+```{r eval=FALSE, include=FALSE}
+sum(is.na(raw_data$water_sample_location))
+```
+
+`water_sample_location`
+
+* `r round(sum(is.na(raw_data$water_sample_location))/nrow(raw_data), 3) * 100` % of values in the `water_sample_location` column are NA.
+
+```{r eval=FALSE, include=FALSE}
+sum(is.na(raw_data$water_sample_location))
+```
+
+```{r echo=FALSE}
+table(raw_data$water_sample_location)
+```
+
+`site_name` - assuming that site_name and water_sample location are the same (removing)
+
+* `r round(sum(is.na(raw_data$site_name))/nrow(raw_data), 3) * 100` % of values in the `site_name` column are NA.
+
+```{r eval=FALSE, include=FALSE}
+sum(is.na(raw_data$site_name))
+
+table(raw_data$site_name)
+
+pathogen_data <- raw_data |> 
+  select(-site_name)
+```
+
+`comments`
+
+* `r round(sum(is.na(raw_data$comments))/nrow(raw_data), 3) * 100` % of values in the `comments` column are NA.
+
+```{r eval=FALSE, include=FALSE}
+sum(is.na(raw_data$comments))
+
+table(raw_data$comments)
+
+pathogen_data <- pathogen_data |> 
+  select(-comments)
+```
+
+`method`
+
+* `r round(sum(is.na(raw_data$method))/nrow(raw_data), 3) * 100` % of values in the `method` column are NA.
+
+```{r eval=FALSE, include=FALSE}
+sum(is.na(raw_data$method))
+```
+
+Unique values of method - assuming the two 24hr composite are the same (fixing)
+
+```{r echo=FALSE}
+table(raw_data$method)
+```
+
+```{r include=FALSE}
+pathogen_data <- raw_data |> 
+  mutate(method = case_when(method == "24 hr Composite" ~ "24 hour composite",
+                            TRUE ~ tolower(method))) 
+```
+
+
+`study_type`
+
+* `r round(sum(is.na(raw_data$study_type))/nrow(raw_data), 3) * 100` % of values in the `study_type` column are NA.
+
+```{r eval=FALSE, include=FALSE}
+sum(is.na(pathogen_data$study_type))
+```
+
+Unique values of study type - assuming upper case is the same than lower case (unifying)
+
+```{r echo=FALSE}
+table(pathogen_data$study_type)
+```
+
+```{r include=FALSE}
+pathogen_data <- pathogen_data |> 
+  mutate(study_type = case_when(study_type == "Index" ~ "index",
+                                study_type %in% c("longtitudinal", "Longitudinal") ~ "longitudinal",
+                                TRUE ~ study_type))
+```
+
+
+Method vs study type
+
+```{r echo=FALSE}
+pathogen_data |> 
+  ggplot(aes(x = study_type, y = method)) +
+  geom_point() +
+  theme_minimal()
+```
+
+Saving Clean Data
+
+```{r echo=FALSE}
+pathogen_data_clean <- pathogen_data |>
+  rename(latitude = unique_locations_water_latitude,
+         longitude = unique_locations_water_longitude,
+         lfc_flow = low_flow_channel_flow_cfs,
+         tao_flow = tao_flow_cfs,
+         hfc_flow = high_flow_channel_flow_cfs) |> 
+  relocate(c(latitude, longitude, river_mile), .after = last_col()) |> 
+  relocate(method, .after = water_sample_location) |> 
+  relocate(c(study_type, spores_l_cs_average), .after = method) |> 
+  select(-time, -turbidity) |> 
+  glimpse()
+```
+
+```{r include=FALSE}
+# save clean data
+write_csv(pathogen_data_clean, "data/pathogen_data.csv")
+```
+
