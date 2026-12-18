@@ -222,7 +222,7 @@
         </dataFormat>
         <distribution>
           <online>
-            <url function="download">https://raw.githubusercontent.com/SRJPE/jpe-pathogen-edi/main/data/pathogen_data.csv</url>
+            <url function="download">https://raw.githubusercontent.com/SRJPE/pathogen-data-edi/main/data/pathogen_data.csv</url>
           </online>
         </distribution>
       </physical>
