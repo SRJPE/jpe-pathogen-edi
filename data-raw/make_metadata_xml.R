@@ -8,7 +8,7 @@ datatable_metadata <-
   dplyr::tibble(filepath = c("data/pathogen_data.csv"),
                 attribute_info = c("data-raw/metadata/pathogen_metadata.xlsx"),
                 datatable_description = c("Feather River Pathogen Data"),
-                datatable_url = paste0("https://raw.githubusercontent.com/SRJPE/jpe-pathogen-edi/explore-data/data/",
+                datatable_url = paste0("https://raw.githubusercontent.com/SRJPE/jpe-pathogen-edi/main/data/",
                                        c("pathogen_data.csv")))
 
 excel_path <- "data-raw/metadata/feather_river_pathogen_metadata.xlsx"
