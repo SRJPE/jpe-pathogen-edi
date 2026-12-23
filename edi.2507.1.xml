@@ -45,19 +45,10 @@
     The California Department of Water Resources (DWR) collected water
     samples from March 2014 through April 2024 at different locations in
     the Feather River between river miles 0.5 and 65 to monitor the
-    spatial and temporal concentration of </para>
-      <para>
-        <emphasis>Ceratonova
-    shasta</emphasis>
-      </para>
-      <para> (</para>
-      <para>
-        <emphasis>C. shasta</emphasis>
-      </para>
-      <para>). Sample
-    collection methods included grab samples from 50 sites and 24-hour
-    composite samples from 2 sites. Samples were filtered and sent to
-    the John L. Fryer Salmon Disease Laboratory at Oregon State
+    spatial and temporal concentration of Ceratonova shasta (C. shasta).
+    Sample collection methods included grab samples from 50 sites and
+    24-hour composite samples from 2 sites. Samples were filtered and
+    sent to the John L. Fryer Salmon Disease Laboratory at Oregon State
     University (OSU) for qPCR analysis. Each record reports the average
     spores per liter of three replicate samples, along with sample date,
     bottle number, location, method, study type, sample temperature,
@@ -137,19 +128,14 @@
     spread over 1, 2, 3, or 4 filter membranes depending on the
     turbidity. The graduated cylinder and filtration funnel were rinsed
     with distilled water, and the rinse water was poured over the filter
-    to help avoid </para>
-          <para>
-            <emphasis>C. shasta</emphasis>
-          </para>
-          <para> spores sticking on the
-    glassware. Filters were folded in 4, inserted into a 2.0 mL
-    centrifuge tub, and frozen immediately after filtration. Between
-    sites, glassware was washed with a lab grade detergent and tap water
-    before being rinsed with distilled water to prevent cross
-    contamination. Frozen samples were sent to the John L. Fryer Salmon
-    Disease Laboratory at Oregon State University (OSU) for qPCR
-    analysis using methods described in Hallett &amp;amp; Bartholomew
-    (2006).
+    to help avoid C. shasta spores sticking on the glassware. Filters
+    were folded in 4, inserted into a 2.0 mL centrifuge tub, and frozen
+    immediately after filtration. Between sites, glassware was washed
+    with a lab grade detergent and tap water before being rinsed with
+    distilled water to prevent cross contamination. Frozen samples were
+    sent to the John L. Fryer Salmon Disease Laboratory at Oregon State
+    University (OSU) for qPCR analysis using methods described in
+    Hallett &amp;amp; Bartholomew (2006).
   </para>
           <para>
     Study type indicates which study a sample is associated with.
@@ -162,16 +148,12 @@
     were collected using either the grab sample method of 24-hour
     composite samples. All 24-hour composite samples were collected at
     corresponding rotary screw trap locations and associated with
-    collection of Chinook salmon for </para>
-          <para>
-    infection analysis as part of a separate dataset. ‘Sentinel’ samples
-    were collected using the grab sample method in conjunction with a
-    sentinel fish-holding study for </para>
-          <para>
-    infection (part of a separate dataset). ‘Beach Seine’ samples were
-    collected in conjunction with beach seining for Chinook salmon –
-    which were sacrificed and fixed for </para>
-          <para>
+    collection of Chinook salmon for C. shasta infection analysis as
+    part of a separate dataset. ‘Sentinel’ samples were collected using
+    the grab sample method in conjunction with a sentinel fish-holding
+    study for C. shasta infection (part of a separate dataset). ‘Beach
+    Seine’ samples were collected in conjunction with beach seining for
+    Chinook salmon – which were sacrificed and fixed for C. shasta
     infection analysis as part of a separate dataset.
   </para>
           <para>
@@ -181,12 +163,8 @@
           <para>
     Hallett, Sascha L., and Jerri L. Bartholomew. "Application of a
     real-time PCR assay to detect and quantify the myxozoan parasite
-    Ceratomyxa shasta in river water samples." </para>
-          <para>
-            <emphasis>Diseases
-    of aquatic organisms</emphasis>
-          </para>
-          <para> 71 (2006): 109-118.
+    Ceratomyxa shasta in river water samples." Diseases of aquatic
+    organisms 71 (2006): 109-118.
   </para>
         </description>
       </methodStep>
