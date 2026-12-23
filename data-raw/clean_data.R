@@ -20,12 +20,15 @@ pathogen_data_clean <- raw_data |>
                                 study_type %in% c("longtitudinal", "Longitudinal") ~ "longitudinal",
                                 TRUE ~ study_type),
          method = case_when(study_type == "beach seine" ~ "grab",
-                            study_type == "longitudinal" ~ "grab",
+                            # study_type == "longitudinal" ~ "grab",
                             TRUE ~ method),
          # study_type = case_when(method == "24 hour composite" ~ "index",
          #                        TRUE ~ study_type),
          spores_l_cs_average = round(spores_l_cs_average, 2),
          bottle_number = as.character(bottle_number)) |>
+  mutate(study_type = if_else(method == "24 hour composite" & study_type == "longitudinal",
+                              "index", study_type, missing = study_type),
+         method = if_else(method == "seine", "grab", method)) |>
 
   rename(latitude = unique_locations_water_latitude,
          longitude = unique_locations_water_longitude) |>

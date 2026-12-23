@@ -292,10 +292,10 @@ sample_date,bottle_number,water_sample_location,method,study_type,spores_l_cs_av
 2016-03-23,169,Below TAO,grab,longitudinal,17.65,NA,39.454253,-121.637287,59
 2016-03-23,170,Below TAO,grab,longitudinal,9.29,NA,39.454253,-121.637287,59
 2016-03-23,171,Below TAO,grab,longitudinal,15.21,NA,39.454253,-121.637287,59
-2016-03-23,172,Herringer 24 HR,grab,longitudinal,52.04,NA,39.315762,-121.624725,45.7
-2016-03-23,173,Herringer 24 HR,grab,longitudinal,81.93,NA,39.315762,-121.624725,45.7
-2016-03-23,174,Herringer 24 HR,grab,longitudinal,54.54,NA,39.315762,-121.624725,45.7
-2016-03-23,175,Herringer 24 HR,grab,longitudinal,70.32,NA,39.315762,-121.624725,45.7
+2016-03-23,172,Herringer 24 HR,24 hour composite,index,52.04,NA,39.315762,-121.624725,45.7
+2016-03-23,173,Herringer 24 HR,24 hour composite,index,81.93,NA,39.315762,-121.624725,45.7
+2016-03-23,174,Herringer 24 HR,24 hour composite,index,54.54,NA,39.315762,-121.624725,45.7
+2016-03-23,175,Herringer 24 HR,24 hour composite,index,70.32,NA,39.315762,-121.624725,45.7
 2016-03-23,166,Above G-95,grab,longitudinal,215.85,NA,39.431133,-121.630848,55.5
 2016-03-29,178,Gridley,grab,index,37.82,12.5,39.35784,-121.63604,50
 2016-03-29,176,Gridley,grab,index,21.84,12.5,39.35784,-121.63604,50
@@ -426,10 +426,10 @@ sample_date,bottle_number,water_sample_location,method,study_type,spores_l_cs_av
 2017-01-05,2,Herringer 24 HR,24 hour composite,index,3.89,8.5,39.315762,-121.624725,45.7
 2017-01-05,1,Herringer 24 HR,24 hour composite,index,5.58,8.5,39.315762,-121.624725,45.7
 2017-01-05,3,Herringer 24 HR,24 hour composite,index,7.27,8.5,39.315762,-121.624725,45.7
-2017-01-24,17,Herringer 24 HR,grab,longitudinal,1.4,NA,39.315762,-121.624725,45.7
-2017-01-24,19,Herringer 24 HR,grab,longitudinal,5.77,NA,39.315762,-121.624725,45.7
-2017-01-24,18,Herringer 24 HR,grab,longitudinal,3.28,NA,39.315762,-121.624725,45.7
-2017-01-24,16,Herringer 24 HR,grab,longitudinal,3.05,NA,39.315762,-121.624725,45.7
+2017-01-24,17,Herringer 24 HR,24 hour composite,index,1.4,NA,39.315762,-121.624725,45.7
+2017-01-24,19,Herringer 24 HR,24 hour composite,index,5.77,NA,39.315762,-121.624725,45.7
+2017-01-24,18,Herringer 24 HR,24 hour composite,index,3.28,NA,39.315762,-121.624725,45.7
+2017-01-24,16,Herringer 24 HR,24 hour composite,index,3.05,NA,39.315762,-121.624725,45.7
 2017-01-25,4,Boyds,grab,longitudinal,0.1,8,39.057323,-121.610581,22.3
 2017-01-25,10,Shawn's Beach,grab,longitudinal,2.12,8.5,39.235861,-121.627948,37.5
 2017-01-25,12,Shawn's Beach,grab,longitudinal,2.53,8.5,39.235861,-121.627948,37.5
@@ -626,9 +626,9 @@ sample_date,bottle_number,water_sample_location,method,study_type,spores_l_cs_av
 2018-03-12,62,Boyds,grab,longitudinal,1.53,11.5,39.057323,-121.610581,22.3
 2018-03-12,66,Train Bridge,grab,longitudinal,1.93,12,39.163565,-121.612504,30.5
 2018-03-12,72,Developing Riffle,grab,longitudinal,5,12,39.373848,-121.64171,52
-2018-03-13,87,Herringer 24 HR,grab,longitudinal,15.65,12.5,39.315762,-121.624725,45.7
-2018-03-13,85,Herringer 24 HR,grab,longitudinal,5.13,12.5,39.315762,-121.624725,45.7
-2018-03-13,86,Herringer 24 HR,grab,longitudinal,4.22,12.5,39.315762,-121.624725,45.7
+2018-03-13,87,Herringer 24 HR,24 hour composite,index,15.65,12.5,39.315762,-121.624725,45.7
+2018-03-13,85,Herringer 24 HR,24 hour composite,index,5.13,12.5,39.315762,-121.624725,45.7
+2018-03-13,86,Herringer 24 HR,24 hour composite,index,4.22,12.5,39.315762,-121.624725,45.7
 2018-03-21,89,Herringer 24 HR,24 hour composite,index,32.76,11.5,39.315762,-121.624725,45.7
 2018-03-21,88,Herringer 24 HR,24 hour composite,index,17.01,11.5,39.315762,-121.624725,45.7
 2018-03-21,90,Herringer 24 HR,24 hour composite,index,24.76,11.5,39.315762,-121.624725,45.7
@@ -683,9 +683,9 @@ sample_date,bottle_number,water_sample_location,method,study_type,spores_l_cs_av
 2018-05-07,115,Star Bend,grab,longitudinal,0,16.7,39.009777,-121.580958,18
 2018-05-07,140,Eye,grab,longitudinal,0,14.5,39.45651,-121.6152,60.2
 2018-05-07,133,Developing Riffle,grab,longitudinal,21.54,17,39.373848,-121.64171,52
-2018-05-08,143,Herringer 24 HR,grab,longitudinal,13.62,18,39.315762,-121.624725,45.7
-2018-05-08,142,Herringer 24 HR,grab,longitudinal,12.93,18,39.315762,-121.624725,45.7
-2018-05-08,144,Herringer 24 HR,grab,longitudinal,22.92,18,39.315762,-121.624725,45.7
+2018-05-08,143,Herringer 24 HR,24 hour composite,index,13.62,18,39.315762,-121.624725,45.7
+2018-05-08,142,Herringer 24 HR,24 hour composite,index,12.93,18,39.315762,-121.624725,45.7
+2018-05-08,144,Herringer 24 HR,24 hour composite,index,22.92,18,39.315762,-121.624725,45.7
 2018-05-09,147,Palm,grab,longitudinal,36.59,17.5,39.41095,-121.627492,55.6
 2018-05-09,146,Palm,grab,longitudinal,12.47,17.5,39.41095,-121.627492,55.6
 2018-05-09,145,Palm,grab,longitudinal,32.79,17.5,39.41095,-121.627492,55.6
@@ -894,13 +894,13 @@ sample_date,bottle_number,water_sample_location,method,study_type,spores_l_cs_av
 2020-01-13,21,Eye,grab,longitudinal,1.09,8.7,39.45651,-121.6152,60.2
 2020-01-13,14,Palm,grab,longitudinal,3.19,8.5,39.41095,-121.627492,55.6
 2020-01-13,23,Riverbend,grab,longitudinal,1.59,8.5,39.504907,-121.578156,65
-2020-01-13,25,Herringer 24 HR,grab,longitudinal,7.16,9,39.315762,-121.624725,45.7
-2020-01-13,26,Herringer 24 HR,grab,longitudinal,3.76,9,39.315762,-121.624725,45.7
+2020-01-13,25,Herringer 24 HR,24 hour composite,index,7.16,9,39.315762,-121.624725,45.7
+2020-01-13,26,Herringer 24 HR,24 hour composite,index,3.76,9,39.315762,-121.624725,45.7
 2020-01-13,22,Riverbend,grab,longitudinal,1.12,8.5,39.504907,-121.578156,65
 2020-01-13,3,Boyds,grab,longitudinal,2.63,8.5,39.057323,-121.610581,22.3
 2020-01-13,1,Boyds,grab,longitudinal,3.68,8.5,39.057323,-121.610581,22.3
 2020-01-13,13,Palm,grab,longitudinal,8.24,8.5,39.41095,-121.627492,55.6
-2020-01-13,27,Herringer 24 HR,grab,longitudinal,2.48,9,39.315762,-121.624725,45.7
+2020-01-13,27,Herringer 24 HR,24 hour composite,index,2.48,9,39.315762,-121.624725,45.7
 2020-01-13,4,Yuba,grab,longitudinal,4.09,9,39.129474,-121.596284,27
 2020-01-13,5,Yuba,grab,longitudinal,9.59,9,39.129474,-121.596284,27
 2020-01-13,6,Yuba,grab,longitudinal,4.36,9,39.129474,-121.596284,27
@@ -967,7 +967,7 @@ sample_date,bottle_number,water_sample_location,method,study_type,spores_l_cs_av
 2020-03-09,NA,Boyds,grab,index,103.84,13,39.057323,-121.610581,22.3
 2020-03-09,NA,Boyds,grab,index,98.98,13,39.057323,-121.610581,22.3
 2020-03-09,NA,Gridley,grab,index,197.34,12,39.35784,-121.63604,50
-2020-03-16,102,Herringer 24 HR,grab,longitudinal,50.06,10,39.315762,-121.624725,45.7
+2020-03-16,102,Herringer 24 HR,24 hour composite,index,50.06,10,39.315762,-121.624725,45.7
 2020-03-16,93,Vance,grab,longitudinal,25.67,11.5,39.451408,-121.639924,58
 2020-03-16,94,Vance,grab,longitudinal,30.83,11.5,39.451408,-121.639924,58
 2020-03-16,95,Vance,grab,longitudinal,41.96,11.5,39.451408,-121.639924,58
@@ -977,8 +977,8 @@ sample_date,bottle_number,water_sample_location,method,study_type,spores_l_cs_av
 2020-03-16,99,Riverbend,grab,longitudinal,0,10.5,39.504907,-121.578156,65
 2020-03-16,101,Riverbend,grab,longitudinal,0,10.5,39.504907,-121.578156,65
 2020-03-16,92,Palm,grab,longitudinal,29.4,11.5,39.41095,-121.627492,55.6
-2020-03-16,103,Herringer 24 HR,grab,longitudinal,59.62,10,39.315762,-121.624725,45.7
-2020-03-16,104,Herringer 24 HR,grab,longitudinal,40.62,10,39.315762,-121.624725,45.7
+2020-03-16,103,Herringer 24 HR,24 hour composite,index,59.62,10,39.315762,-121.624725,45.7
+2020-03-16,104,Herringer 24 HR,24 hour composite,index,40.62,10,39.315762,-121.624725,45.7
 2020-03-16,87,Gridley,grab,longitudinal,84.23,11.5,39.35784,-121.63604,50
 2020-03-16,100,Riverbend,grab,longitudinal,0,10.5,39.504907,-121.578156,65
 2020-03-16,84,Live Oak,grab,longitudinal,95.36,11.5,39.27305,-121.63153,41.5
@@ -1013,13 +1013,13 @@ sample_date,bottle_number,water_sample_location,method,study_type,spores_l_cs_av
 2020-04-06,135,Riverbend,grab,longitudinal,1.37,12,39.504907,-121.578156,65
 2020-04-06,136,Riverbend,grab,longitudinal,4.9,12,39.504907,-121.578156,65
 2020-04-06,137,Riverbend,grab,longitudinal,2,12,39.504907,-121.578156,65
-2020-04-06,140,Herringer 24 HR,grab,longitudinal,57.7,11,39.315762,-121.624725,45.7
+2020-04-06,140,Herringer 24 HR,24 hour composite,index,57.7,11,39.315762,-121.624725,45.7
 2020-04-06,117,Boyds,grab,longitudinal,7.65,11,39.057323,-121.610581,22.3
-2020-04-06,139,Herringer 24 HR,grab,longitudinal,64.71,11,39.315762,-121.624725,45.7
+2020-04-06,139,Herringer 24 HR,24 hour composite,index,64.71,11,39.315762,-121.624725,45.7
 2020-04-06,118,Boyds,grab,longitudinal,13.73,11,39.057323,-121.610581,22.3
 2020-04-06,127,Gridley,grab,longitudinal,45.25,11.5,39.35784,-121.63604,50
 2020-04-06,114,Eye,grab,longitudinal,0,11.5,39.45651,-121.6152,60.2
-2020-04-06,138,Herringer 24 HR,grab,longitudinal,45.32,11,39.315762,-121.624725,45.7
+2020-04-06,138,Herringer 24 HR,24 hour composite,index,45.32,11,39.315762,-121.624725,45.7
 2020-04-06,119,Boyds,grab,longitudinal,13.73,11,39.057323,-121.610581,22.3
 2020-04-06,116,Eye,grab,longitudinal,0.31,11.5,39.45651,-121.6152,60.2
 2020-04-06,120,Feather River Parkway,grab,longitudinal,54.18,12,39.14563,-121.60586,28.2
@@ -1049,9 +1049,9 @@ sample_date,bottle_number,water_sample_location,method,study_type,spores_l_cs_av
 2020-05-04,161,Live Oak,grab,longitudinal,10.12,19,39.27305,-121.63153,41.5
 2020-05-04,157,Feather River Parkway,grab,longitudinal,17.44,19,39.14563,-121.60586,28.2
 2020-05-04,173,Eye,grab,longitudinal,0,14.5,39.45651,-121.6152,60.2
-2020-05-04,179,Herringer 24 HR,grab,longitudinal,23.51,17.5,39.315762,-121.624725,45.7
-2020-05-04,178,Herringer 24 HR,grab,longitudinal,28.82,17.5,39.315762,-121.624725,45.7
-2020-05-04,177,Herringer 24 HR,grab,longitudinal,36.64,17.5,39.315762,-121.624725,45.7
+2020-05-04,179,Herringer 24 HR,24 hour composite,index,23.51,17.5,39.315762,-121.624725,45.7
+2020-05-04,178,Herringer 24 HR,24 hour composite,index,28.82,17.5,39.315762,-121.624725,45.7
+2020-05-04,177,Herringer 24 HR,24 hour composite,index,36.64,17.5,39.315762,-121.624725,45.7
 2020-05-04,176,Riverbend,grab,longitudinal,1.68,14.5,39.504907,-121.578156,65
 2020-05-04,175,Riverbend,grab,longitudinal,0,14.5,39.504907,-121.578156,65
 2020-05-04,159,Live Oak,grab,longitudinal,20.67,19,39.27305,-121.63153,41.5
@@ -1220,14 +1220,14 @@ sample_date,bottle_number,water_sample_location,method,study_type,spores_l_cs_av
 2022-01-10,21,Tag Shack,grab,longitudinal,0,9.5,39.458053,-121.638522,59
 2022-01-10,23,Eye,grab,longitudinal,0,10,39.45651,-121.6152,60.2
 2022-01-10,24,Eye,grab,longitudinal,0,10,39.45651,-121.6152,60.2
-2022-01-10,26,Eye 24 HR,grab,longitudinal,0.2,8.5,39.45651,-121.6152,60.2
-2022-01-10,27,Eye 24 HR,grab,longitudinal,1.6,8.5,39.45651,-121.6152,60.2
+2022-01-10,26,Eye 24 HR,24 hour composite,index,0.2,8.5,39.45651,-121.6152,60.2
+2022-01-10,27,Eye 24 HR,24 hour composite,index,1.6,8.5,39.45651,-121.6152,60.2
 2022-01-10,20,Tag Shack,grab,longitudinal,0,9.5,39.458053,-121.638522,59
 2022-01-10,1,Boyds,grab,longitudinal,1,9.5,39.057323,-121.610581,22.3
 2022-01-10,13,Palm,grab,longitudinal,30.3,9.5,39.41095,-121.627492,55.6
 2022-01-10,2,Boyds,grab,longitudinal,0.9,9.5,39.057323,-121.610581,22.3
 2022-01-10,3,Boyds,grab,longitudinal,1.7,9.5,39.057323,-121.610581,22.3
-2022-01-10,25,Eye 24 HR,grab,longitudinal,0,8.5,39.45651,-121.6152,60.2
+2022-01-10,25,Eye 24 HR,24 hour composite,index,0,8.5,39.45651,-121.6152,60.2
 2022-01-10,4,Feather River Parkway,grab,longitudinal,4.5,10.5,39.14563,-121.60586,28.2
 2022-01-10,5,Feather River Parkway,grab,longitudinal,1.8,10.5,39.14563,-121.60586,28.2
 2022-01-10,6,Feather River Parkway,grab,longitudinal,2.8,10.5,39.14563,-121.60586,28.2
@@ -1237,15 +1237,15 @@ sample_date,bottle_number,water_sample_location,method,study_type,spores_l_cs_av
 2022-01-10,10,Gridley,grab,longitudinal,37.3,10,39.35784,-121.63604,50
 2022-01-10,11,Gridley,grab,longitudinal,41.9,10,39.35784,-121.63604,50
 2022-01-10,12,Gridley,grab,longitudinal,13.5,10,39.35784,-121.63604,50
-2022-01-11,28,Herringer 24 HR,grab,longitudinal,25.3,9.5,39.315762,-121.624725,45.7
-2022-01-11,29,Herringer 24 HR,grab,longitudinal,116.5,9.5,39.315762,-121.624725,45.7
-2022-01-11,30,Herringer 24 HR,grab,longitudinal,55.3,9.5,39.315762,-121.624725,45.7
-2022-01-17,31,Eye 24 HR,grab,longitudinal,0.9,9,39.45651,-121.6152,60.2
-2022-01-17,35,Herringer 24 HR,grab,longitudinal,37.3,9.5,39.315762,-121.624725,45.7
-2022-01-17,36,Herringer 24 HR,grab,longitudinal,34.8,9.5,39.315762,-121.624725,45.7
-2022-01-17,32,Eye 24 HR,grab,longitudinal,0.1,9,39.45651,-121.6152,60.2
-2022-01-17,34,Herringer 24 HR,grab,longitudinal,31.5,9.5,39.315762,-121.624725,45.7
-2022-01-17,33,Eye 24 HR,grab,longitudinal,0.3,9,39.45651,-121.6152,60.2
+2022-01-11,28,Herringer 24 HR,24 hour composite,index,25.3,9.5,39.315762,-121.624725,45.7
+2022-01-11,29,Herringer 24 HR,24 hour composite,index,116.5,9.5,39.315762,-121.624725,45.7
+2022-01-11,30,Herringer 24 HR,24 hour composite,index,55.3,9.5,39.315762,-121.624725,45.7
+2022-01-17,31,Eye 24 HR,24 hour composite,index,0.9,9,39.45651,-121.6152,60.2
+2022-01-17,35,Herringer 24 HR,24 hour composite,index,37.3,9.5,39.315762,-121.624725,45.7
+2022-01-17,36,Herringer 24 HR,24 hour composite,index,34.8,9.5,39.315762,-121.624725,45.7
+2022-01-17,32,Eye 24 HR,24 hour composite,index,0.1,9,39.45651,-121.6152,60.2
+2022-01-17,34,Herringer 24 HR,24 hour composite,index,31.5,9.5,39.315762,-121.624725,45.7
+2022-01-17,33,Eye 24 HR,24 hour composite,index,0.3,9,39.45651,-121.6152,60.2
 2022-01-24,58,Eye,grab,longitudinal,0,10.5,39.45651,-121.6152,60.2
 2022-01-24,51,Palm,grab,longitudinal,71.1,10,39.41095,-121.627492,55.6
 2022-01-24,52,Vance,grab,longitudinal,50.5,10,39.451408,-121.639924,58
@@ -1254,13 +1254,13 @@ sample_date,bottle_number,water_sample_location,method,study_type,spores_l_cs_av
 2022-01-24,55,Tag Shack,grab,longitudinal,0,10.5,39.458053,-121.638522,59
 2022-01-24,57,Tag Shack,grab,longitudinal,0,10.5,39.458053,-121.638522,59
 2022-01-24,59,Eye,grab,longitudinal,1.4,10.5,39.45651,-121.6152,60.2
-2022-01-24,63,Eye 24 HR,grab,longitudinal,0,10.5,39.45651,-121.6152,60.2
-2022-01-24,61,Eye 24 HR,grab,longitudinal,0.4,10.5,39.45651,-121.6152,60.2
+2022-01-24,63,Eye 24 HR,24 hour composite,index,0,10.5,39.45651,-121.6152,60.2
+2022-01-24,61,Eye 24 HR,24 hour composite,index,0.4,10.5,39.45651,-121.6152,60.2
 2022-01-24,60,Eye,grab,longitudinal,0,10.5,39.45651,-121.6152,60.2
 2022-01-24,50,Palm,grab,longitudinal,36.4,10,39.41095,-121.627492,55.6
 2022-01-24,56,Tag Shack,grab,longitudinal,0,10.5,39.458053,-121.638522,59
 2022-01-24,41,Feather River Parkway,grab,longitudinal,3.5,9.5,39.14563,-121.60586,28.2
-2022-01-24,62,Eye 24 HR,grab,longitudinal,0.6,10.5,39.45651,-121.6152,60.2
+2022-01-24,62,Eye 24 HR,24 hour composite,index,0.6,10.5,39.45651,-121.6152,60.2
 2022-01-24,37,Boyds,grab,longitudinal,1.9,9.5,39.057323,-121.610581,22.3
 2022-01-24,38,Boyds,grab,longitudinal,1.5,9.5,39.057323,-121.610581,22.3
 2022-01-24,49,Palm,grab,longitudinal,40.4,10,39.41095,-121.627492,55.6
@@ -1273,26 +1273,26 @@ sample_date,bottle_number,water_sample_location,method,study_type,spores_l_cs_av
 2022-01-24,47,Gridley,grab,longitudinal,25,10,39.35784,-121.63604,50
 2022-01-24,48,Gridley,grab,longitudinal,27,10,39.35784,-121.63604,50
 2022-01-24,39,Boyds,grab,longitudinal,2.5,9.5,39.057323,-121.610581,22.3
-2022-01-25,64,Herringer 24 HR,grab,longitudinal,23.9,9,39.315762,-121.624725,45.7
-2022-01-25,65,Herringer 24 HR,grab,longitudinal,24.3,9,39.315762,-121.624725,45.7
-2022-01-25,66,Herringer 24 HR,grab,longitudinal,38.4,9,39.315762,-121.624725,45.7
-2022-01-31,67,Eye 24 HR,grab,longitudinal,1.2,9,39.45651,-121.6152,60.2
-2022-01-31,68,Eye 24 HR,grab,longitudinal,0,9,39.45651,-121.6152,60.2
-2022-01-31,69,Eye 24 HR,grab,longitudinal,0.3,9,39.45651,-121.6152,60.2
-2022-02-02,70,Herringer 24 HR,grab,longitudinal,32.9,NA,39.315762,-121.624725,45.7
-2022-02-02,71,Herringer 24 HR,grab,longitudinal,64.2,NA,39.315762,-121.624725,45.7
-2022-02-02,72,Herringer 24 HR,grab,longitudinal,31.5,NA,39.315762,-121.624725,45.7
+2022-01-25,64,Herringer 24 HR,24 hour composite,index,23.9,9,39.315762,-121.624725,45.7
+2022-01-25,65,Herringer 24 HR,24 hour composite,index,24.3,9,39.315762,-121.624725,45.7
+2022-01-25,66,Herringer 24 HR,24 hour composite,index,38.4,9,39.315762,-121.624725,45.7
+2022-01-31,67,Eye 24 HR,24 hour composite,index,1.2,9,39.45651,-121.6152,60.2
+2022-01-31,68,Eye 24 HR,24 hour composite,index,0,9,39.45651,-121.6152,60.2
+2022-01-31,69,Eye 24 HR,24 hour composite,index,0.3,9,39.45651,-121.6152,60.2
+2022-02-02,70,Herringer 24 HR,24 hour composite,index,32.9,NA,39.315762,-121.624725,45.7
+2022-02-02,71,Herringer 24 HR,24 hour composite,index,64.2,NA,39.315762,-121.624725,45.7
+2022-02-02,72,Herringer 24 HR,24 hour composite,index,31.5,NA,39.315762,-121.624725,45.7
 2022-02-07,95,Eye,grab,longitudinal,0.9,10.5,39.45651,-121.6152,60.2
 2022-02-07,87,Palm,grab,longitudinal,85.6,10,39.41095,-121.627492,55.6
-2022-02-07,99,Eye 24 HR,grab,longitudinal,0.3,10,39.45651,-121.6152,60.2
+2022-02-07,99,Eye 24 HR,24 hour composite,index,0.3,10,39.45651,-121.6152,60.2
 2022-02-07,89,Vance,grab,longitudinal,31.6,10,39.451408,-121.639924,58
 2022-02-07,90,Vance,grab,longitudinal,65.1,10,39.451408,-121.639924,58
 2022-02-07,91,Tag Shack,grab,longitudinal,0,10,39.458053,-121.638522,59
 2022-02-07,92,Tag Shack,grab,longitudinal,0,10,39.458053,-121.638522,59
 2022-02-07,94,Eye,grab,longitudinal,0.2,10.5,39.45651,-121.6152,60.2
 2022-02-07,96,Eye,grab,longitudinal,0.4,10.5,39.45651,-121.6152,60.2
-2022-02-07,97,Eye 24 HR,grab,longitudinal,0.1,10,39.45651,-121.6152,60.2
-2022-02-07,98,Eye 24 HR,grab,longitudinal,1.3,10,39.45651,-121.6152,60.2
+2022-02-07,97,Eye 24 HR,24 hour composite,index,0.1,10,39.45651,-121.6152,60.2
+2022-02-07,98,Eye 24 HR,24 hour composite,index,1.3,10,39.45651,-121.6152,60.2
 2022-02-07,86,Palm,grab,longitudinal,82.7,10,39.41095,-121.627492,55.6
 2022-02-07,93,Tag Shack,grab,longitudinal,0,10,39.458053,-121.638522,59
 2022-02-07,76,Feather River Parkway,grab,longitudinal,47.7,10,39.14563,-121.60586,28.2
@@ -1309,21 +1309,21 @@ sample_date,bottle_number,water_sample_location,method,study_type,spores_l_cs_av
 2022-02-07,83,Gridley,grab,longitudinal,64.3,10,39.35784,-121.63604,50
 2022-02-07,84,Gridley,grab,longitudinal,22.9,10,39.35784,-121.63604,50
 2022-02-07,74,Boyds,grab,longitudinal,18.8,10,39.057323,-121.610581,22.3
-2022-02-08,100,Herringer 24 HR,grab,longitudinal,10.9,NA,39.315762,-121.624725,45.7
-2022-02-08,101,Herringer 24 HR,grab,longitudinal,12.8,NA,39.315762,-121.624725,45.7
-2022-02-08,102,Herringer 24 HR,grab,longitudinal,11.8,NA,39.315762,-121.624725,45.7
-2022-02-14,104,Herringer 24 HR,grab,longitudinal,22.6,12,39.315762,-121.624725,45.7
-2022-02-14,108,Eye 24 HR,grab,longitudinal,1.7,10,39.45651,-121.6152,60.2
-2022-02-14,107,Eye 24 HR,grab,longitudinal,0.3,10,39.45651,-121.6152,60.2
-2022-02-14,103,Herringer 24 HR,grab,longitudinal,10.2,12,39.315762,-121.624725,45.7
-2022-02-14,106,Eye 24 HR,grab,longitudinal,0.8,10,39.45651,-121.6152,60.2
-2022-02-14,105,Herringer 24 HR,grab,longitudinal,27.6,12,39.315762,-121.624725,45.7
-2022-02-21,134,Herringer 24 HR,grab,longitudinal,39.1,10.5,39.315762,-121.624725,45.7
-2022-02-21,133,Herringer 24 HR,grab,longitudinal,18,10.5,39.315762,-121.624725,45.7
-2022-02-21,135,Herringer 24 HR,grab,longitudinal,14.6,10.5,39.315762,-121.624725,45.7
-2022-02-21,136,Eye 24 HR,grab,longitudinal,1.7,10,39.45651,-121.6152,60.2
-2022-02-21,137,Eye 24 HR,grab,longitudinal,1.4,10,39.45651,-121.6152,60.2
-2022-02-21,138,Eye 24 HR,grab,longitudinal,37,10,39.45651,-121.6152,60.2
+2022-02-08,100,Herringer 24 HR,24 hour composite,index,10.9,NA,39.315762,-121.624725,45.7
+2022-02-08,101,Herringer 24 HR,24 hour composite,index,12.8,NA,39.315762,-121.624725,45.7
+2022-02-08,102,Herringer 24 HR,24 hour composite,index,11.8,NA,39.315762,-121.624725,45.7
+2022-02-14,104,Herringer 24 HR,24 hour composite,index,22.6,12,39.315762,-121.624725,45.7
+2022-02-14,108,Eye 24 HR,24 hour composite,index,1.7,10,39.45651,-121.6152,60.2
+2022-02-14,107,Eye 24 HR,24 hour composite,index,0.3,10,39.45651,-121.6152,60.2
+2022-02-14,103,Herringer 24 HR,24 hour composite,index,10.2,12,39.315762,-121.624725,45.7
+2022-02-14,106,Eye 24 HR,24 hour composite,index,0.8,10,39.45651,-121.6152,60.2
+2022-02-14,105,Herringer 24 HR,24 hour composite,index,27.6,12,39.315762,-121.624725,45.7
+2022-02-21,134,Herringer 24 HR,24 hour composite,index,39.1,10.5,39.315762,-121.624725,45.7
+2022-02-21,133,Herringer 24 HR,24 hour composite,index,18,10.5,39.315762,-121.624725,45.7
+2022-02-21,135,Herringer 24 HR,24 hour composite,index,14.6,10.5,39.315762,-121.624725,45.7
+2022-02-21,136,Eye 24 HR,24 hour composite,index,1.7,10,39.45651,-121.6152,60.2
+2022-02-21,137,Eye 24 HR,24 hour composite,index,1.4,10,39.45651,-121.6152,60.2
+2022-02-21,138,Eye 24 HR,24 hour composite,index,37,10,39.45651,-121.6152,60.2
 2022-02-22,123,Palm,grab,longitudinal,45,11,39.41095,-121.627492,55.6
 2022-02-22,124,Vance,grab,longitudinal,17.8,11,39.451408,-121.639924,58
 2022-02-22,131,Eye,grab,longitudinal,3.4,10.5,39.45651,-121.6152,60.2
@@ -1348,12 +1348,12 @@ sample_date,bottle_number,water_sample_location,method,study_type,spores_l_cs_av
 2022-02-22,122,Palm,grab,longitudinal,33.3,11,39.41095,-121.627492,55.6
 2022-02-22,109,Boyds,grab,longitudinal,14.2,10.5,39.057323,-121.610581,22.3
 2022-02-22,114,Feather River Parkway,grab,longitudinal,18.2,11.5,39.14563,-121.60586,28.2
-2022-02-28,140,Eye 24 HR,grab,longitudinal,2,10,39.45651,-121.6152,60.2
-2022-02-28,143,Herringer 24 HR,grab,longitudinal,17.7,11.5,39.315762,-121.624725,45.7
-2022-02-28,144,Herringer 24 HR,grab,longitudinal,19.8,11.5,39.315762,-121.624725,45.7
-2022-02-28,141,Eye 24 HR,grab,longitudinal,0.5,10,39.45651,-121.6152,60.2
-2022-02-28,139,Eye 24 HR,grab,longitudinal,0,10,39.45651,-121.6152,60.2
-2022-02-28,142,Herringer 24 HR,grab,longitudinal,6.9,11.5,39.315762,-121.624725,45.7
+2022-02-28,140,Eye 24 HR,24 hour composite,index,2,10,39.45651,-121.6152,60.2
+2022-02-28,143,Herringer 24 HR,24 hour composite,index,17.7,11.5,39.315762,-121.624725,45.7
+2022-02-28,144,Herringer 24 HR,24 hour composite,index,19.8,11.5,39.315762,-121.624725,45.7
+2022-02-28,141,Eye 24 HR,24 hour composite,index,0.5,10,39.45651,-121.6152,60.2
+2022-02-28,139,Eye 24 HR,24 hour composite,index,0,10,39.45651,-121.6152,60.2
+2022-02-28,142,Herringer 24 HR,24 hour composite,index,6.9,11.5,39.315762,-121.624725,45.7
 2022-03-07,168,Eye,grab,longitudinal,1.9,10.5,39.45651,-121.6152,60.2
 2022-03-07,160,Vance,grab,longitudinal,17.1,11.5,39.451408,-121.639924,58
 2022-03-07,162,Vance,grab,longitudinal,13.4,11.5,39.451408,-121.639924,58
@@ -1362,9 +1362,9 @@ sample_date,bottle_number,water_sample_location,method,study_type,spores_l_cs_av
 2022-03-07,165,Tag Shack,grab,longitudinal,0,12,39.458053,-121.638522,59
 2022-03-07,167,Eye,grab,longitudinal,3,10.5,39.45651,-121.6152,60.2
 2022-03-07,158,Palm,grab,longitudinal,10.9,11,39.41095,-121.627492,55.6
-2022-03-07,169,Eye 24 HR,grab,longitudinal,1.4,9.5,39.45651,-121.6152,60.2
-2022-03-07,170,Eye 24 HR,grab,longitudinal,2.1,9.5,39.45651,-121.6152,60.2
-2022-03-07,171,Eye 24 HR,grab,longitudinal,0.1,9.5,39.45651,-121.6152,60.2
+2022-03-07,169,Eye 24 HR,24 hour composite,index,1.4,9.5,39.45651,-121.6152,60.2
+2022-03-07,170,Eye 24 HR,24 hour composite,index,2.1,9.5,39.45651,-121.6152,60.2
+2022-03-07,171,Eye 24 HR,24 hour composite,index,0.1,9.5,39.45651,-121.6152,60.2
 2022-03-07,159,Palm,grab,longitudinal,12.8,11,39.41095,-121.627492,55.6
 2022-03-07,166,Eye,grab,longitudinal,0.2,10.5,39.45651,-121.6152,60.2
 2022-03-07,150,Feather River Parkway,grab,longitudinal,11.3,11,39.14563,-121.60586,28.2
@@ -1381,27 +1381,27 @@ sample_date,bottle_number,water_sample_location,method,study_type,spores_l_cs_av
 2022-03-07,156,Gridley,grab,longitudinal,11.5,11,39.35784,-121.63604,50
 2022-03-07,145,Boyds,grab,longitudinal,11.3,11,39.057323,-121.610581,22.3
 2022-03-07,148,Feather River Parkway,grab,longitudinal,16,11,39.14563,-121.60586,28.2
-2022-03-08,172,Herringer 24 HR,grab,longitudinal,6.4,11,39.315762,-121.624725,45.7
-2022-03-08,173,Herringer 24 HR,grab,longitudinal,8.1,11,39.315762,-121.624725,45.7
-2022-03-08,174,Herringer 24 HR,grab,longitudinal,11.1,11,39.315762,-121.624725,45.7
-2022-03-14,176,Eye 24 HR,grab,longitudinal,0,11,39.45651,-121.6152,60.2
-2022-03-14,180,Herringer 24 HR,grab,longitudinal,16.5,12,39.315762,-121.624725,45.7
-2022-03-14,179,Herringer 24 HR,grab,longitudinal,10.4,12,39.315762,-121.624725,45.7
-2022-03-14,175,Eye 24 HR,grab,longitudinal,3.2,11,39.45651,-121.6152,60.2
-2022-03-14,177,Eye 24 HR,grab,longitudinal,0,11,39.45651,-121.6152,60.2
-2022-03-14,178,Herringer 24 HR,grab,longitudinal,26.6,12,39.315762,-121.624725,45.7
-2022-03-21,206,Eye 24 HR,grab,longitudinal,2.6,12.5,39.45651,-121.6152,60.2
+2022-03-08,172,Herringer 24 HR,24 hour composite,index,6.4,11,39.315762,-121.624725,45.7
+2022-03-08,173,Herringer 24 HR,24 hour composite,index,8.1,11,39.315762,-121.624725,45.7
+2022-03-08,174,Herringer 24 HR,24 hour composite,index,11.1,11,39.315762,-121.624725,45.7
+2022-03-14,176,Eye 24 HR,24 hour composite,index,0,11,39.45651,-121.6152,60.2
+2022-03-14,180,Herringer 24 HR,24 hour composite,index,16.5,12,39.315762,-121.624725,45.7
+2022-03-14,179,Herringer 24 HR,24 hour composite,index,10.4,12,39.315762,-121.624725,45.7
+2022-03-14,175,Eye 24 HR,24 hour composite,index,3.2,11,39.45651,-121.6152,60.2
+2022-03-14,177,Eye 24 HR,24 hour composite,index,0,11,39.45651,-121.6152,60.2
+2022-03-14,178,Herringer 24 HR,24 hour composite,index,26.6,12,39.315762,-121.624725,45.7
+2022-03-21,206,Eye 24 HR,24 hour composite,index,2.6,12.5,39.45651,-121.6152,60.2
 2022-03-21,198,Vance,grab,longitudinal,12.6,13.5,39.451408,-121.639924,58
 2022-03-21,199,Tag Shack,grab,longitudinal,0,13.5,39.458053,-121.638522,59
 2022-03-21,200,Tag Shack,grab,longitudinal,0,13.5,39.458053,-121.638522,59
 2022-03-21,201,Tag Shack,grab,longitudinal,0,13.5,39.458053,-121.638522,59
 2022-03-21,202,Eye,grab,longitudinal,6.1,13,39.45651,-121.6152,60.2
 2022-03-21,203,eye,grab,longitudinal,0.3,13,39.45651,-121.6152,60.2
-2022-03-21,205,Eye 24 HR,grab,longitudinal,2.5,12.5,39.45651,-121.6152,60.2
-2022-03-21,207,Eye 24 HR,grab,longitudinal,1.3,12.5,39.45651,-121.6152,60.2
-2022-03-21,208,Herringer 24 HR,grab,longitudinal,22.6,14,39.315762,-121.624725,45.7
-2022-03-21,209,Herringer 24 HR,grab,longitudinal,13.5,14,39.315762,-121.624725,45.7
-2022-03-21,210,Herringer 24 HR,grab,longitudinal,22.8,14,39.315762,-121.624725,45.7
+2022-03-21,205,Eye 24 HR,24 hour composite,index,2.5,12.5,39.45651,-121.6152,60.2
+2022-03-21,207,Eye 24 HR,24 hour composite,index,1.3,12.5,39.45651,-121.6152,60.2
+2022-03-21,208,Herringer 24 HR,24 hour composite,index,22.6,14,39.315762,-121.624725,45.7
+2022-03-21,209,Herringer 24 HR,24 hour composite,index,13.5,14,39.315762,-121.624725,45.7
+2022-03-21,210,Herringer 24 HR,24 hour composite,index,22.8,14,39.315762,-121.624725,45.7
 2022-03-21,189,Live Oak,grab,longitudinal,18.9,13.5,39.27305,-121.63153,41.5
 2022-03-21,197,Vance,grab,longitudinal,12.7,13.5,39.451408,-121.639924,58
 2022-03-21,204,Eye,grab,longitudinal,0.9,13,39.45651,-121.6152,60.2
@@ -1420,12 +1420,12 @@ sample_date,bottle_number,water_sample_location,method,study_type,spores_l_cs_av
 2022-03-21,194,Palm,grab,longitudinal,20.8,13.5,39.41095,-121.627492,55.6
 2022-03-21,195,Palm,grab,longitudinal,12,13.5,39.41095,-121.627492,55.6
 2022-03-21,187,Live Oak,grab,longitudinal,19.7,13.5,39.27305,-121.63153,41.5
-2022-03-28,235,Eye 24 HR,grab,longitudinal,0,13,39.45651,-121.6152,60.2
-2022-03-28,236,Eye 24 HR,grab,longitudinal,0.2,13,39.45651,-121.6152,60.2
-2022-03-28,237,Eye 24 HR,grab,longitudinal,2.1,13,39.45651,-121.6152,60.2
-2022-03-28,239,Herringer 24 HR,grab,longitudinal,8.4,14.5,39.315762,-121.624725,45.7
-2022-03-28,240,Herringer 24 HR,grab,longitudinal,12.7,14.5,39.315762,-121.624725,45.7
-2022-03-28,238,Herringer 24 HR,grab,longitudinal,8.9,14.5,39.315762,-121.624725,45.7
+2022-03-28,235,Eye 24 HR,24 hour composite,index,0,13,39.45651,-121.6152,60.2
+2022-03-28,236,Eye 24 HR,24 hour composite,index,0.2,13,39.45651,-121.6152,60.2
+2022-03-28,237,Eye 24 HR,24 hour composite,index,2.1,13,39.45651,-121.6152,60.2
+2022-03-28,239,Herringer 24 HR,24 hour composite,index,8.4,14.5,39.315762,-121.624725,45.7
+2022-03-28,240,Herringer 24 HR,24 hour composite,index,12.7,14.5,39.315762,-121.624725,45.7
+2022-03-28,238,Herringer 24 HR,24 hour composite,index,8.9,14.5,39.315762,-121.624725,45.7
 2022-03-29,225,Palm,grab,longitudinal,36.5,15,39.41095,-121.627492,55.6
 2022-03-29,234,Eye,grab,longitudinal,0.2,13,39.45651,-121.6152,60.2
 2022-03-29,233,Eye,grab,longitudinal,0.4,13,39.45651,-121.6152,60.2
@@ -1459,9 +1459,9 @@ sample_date,bottle_number,water_sample_location,method,study_type,spores_l_cs_av
 2022-04-04,261,Tag Shack,grab,longitudinal,0,15.5,39.458053,-121.638522,59
 2022-04-04,263,Eye,grab,longitudinal,0.1,14,39.45651,-121.6152,60.2
 2022-04-04,264,Eye,grab,longitudinal,0.7,14,39.45651,-121.6152,60.2
-2022-04-04,265,Eye 24 HR,grab,longitudinal,0,NA,39.45651,-121.6152,60.2
-2022-04-04,266,Eye 24 HR,grab,longitudinal,0,NA,39.45651,-121.6152,60.2
-2022-04-04,267,Eye 24 HR,grab,longitudinal,0.1,NA,39.45651,-121.6152,60.2
+2022-04-04,265,Eye 24 HR,24 hour composite,index,0,NA,39.45651,-121.6152,60.2
+2022-04-04,266,Eye 24 HR,24 hour composite,index,0,NA,39.45651,-121.6152,60.2
+2022-04-04,267,Eye 24 HR,24 hour composite,index,0.1,NA,39.45651,-121.6152,60.2
 2022-04-04,247,Live Oak,grab,longitudinal,8.1,15.5,39.27305,-121.63153,41.5
 2022-04-04,256,Vance,grab,longitudinal,8.7,15,39.451408,-121.639924,58
 2022-04-04,241,Boyds,grab,longitudinal,2.2,15.5,39.057323,-121.610581,22.3
@@ -1515,11 +1515,11 @@ sample_date,bottle_number,water_sample_location,method,study_type,spores_l_cs_av
 2024-01-08,9,Feather River Parkway,grab,longitudinal,3.4,8,39.14563,-121.60586,28.2
 2024-01-08,8,Feather River Parkway,grab,longitudinal,4.9,8,39.14563,-121.60586,28.2
 2024-01-08,7,Feather River Parkway,grab,longitudinal,5.8,8,39.14563,-121.60586,28.2
-2024-01-08,6,Herringer 24 HR,grab,longitudinal,7.4,8.5,39.315762,-121.624725,45.7
+2024-01-08,6,Herringer 24 HR,24 hour composite,index,7.4,8.5,39.315762,-121.624725,45.7
 2024-01-08,14,Live Oak,grab,longitudinal,3,8.5,39.27305,-121.63153,41.5
 2024-01-08,24,Vance,grab,longitudinal,3.6,9,39.451408,-121.639924,58
 2024-01-08,2,Boyds,grab,longitudinal,0.8,8,39.057323,-121.610581,22.3
-2024-01-08,5,Herringer 24 HR,grab,longitudinal,4.9,8.5,39.315762,-121.624725,45.7
+2024-01-08,5,Herringer 24 HR,24 hour composite,index,4.9,8.5,39.315762,-121.624725,45.7
 2024-01-08,15,Live Oak,grab,longitudinal,3.6,8.5,39.27305,-121.63153,41.5
 2024-01-08,16,Gridley,grab,longitudinal,5.7,8,39.35784,-121.63604,50
 2024-01-08,19,Palm,grab,longitudinal,2.8,9,39.41095,-121.627492,55.6
@@ -1536,11 +1536,11 @@ sample_date,bottle_number,water_sample_location,method,study_type,spores_l_cs_av
 2024-01-08,17,Gridley,grab,longitudinal,4.1,8,39.35784,-121.63604,50
 2024-01-09,18,Gridley,grab,longitudinal,7.1,8,39.35784,-121.63604,50
 2024-01-09,21,Palm,grab,longitudinal,5,9,39.41095,-121.627492,55.6
-2024-01-14,31,Herringer 24 HR,grab,longitudinal,12.9,8.5,39.315762,-121.624725,45.7
-2024-01-14,32,Herringer 24 HR,grab,longitudinal,14.6,8.5,39.315762,-121.624725,45.7
-2024-01-14,33,Herringer 24 HR,grab,longitudinal,8.3,8.5,39.315762,-121.624725,45.7
-2024-01-21,35,Herringer 24 HR,grab,longitudinal,18,10,39.315762,-121.624725,45.7
-2024-01-21,34,Herringer 24 HR,grab,longitudinal,9.3,10,39.315762,-121.624725,45.7
+2024-01-14,31,Herringer 24 HR,24 hour composite,index,12.9,8.5,39.315762,-121.624725,45.7
+2024-01-14,32,Herringer 24 HR,24 hour composite,index,14.6,8.5,39.315762,-121.624725,45.7
+2024-01-14,33,Herringer 24 HR,24 hour composite,index,8.3,8.5,39.315762,-121.624725,45.7
+2024-01-21,35,Herringer 24 HR,24 hour composite,index,18,10,39.315762,-121.624725,45.7
+2024-01-21,34,Herringer 24 HR,24 hour composite,index,9.3,10,39.315762,-121.624725,45.7
 2024-01-22,47,Palm,grab,longitudinal,9.8,9,39.41095,-121.627492,55.6
 2024-01-22,48,Vance,grab,longitudinal,6.4,9,39.451408,-121.639924,58
 2024-01-22,49,Vance,grab,longitudinal,9.3,9,39.451408,-121.639924,58
@@ -1560,16 +1560,16 @@ sample_date,bottle_number,water_sample_location,method,study_type,spores_l_cs_av
 2024-01-22,39,Feather River Parkway,grab,longitudinal,1.4,8.5,39.14563,-121.60586,28.2
 2024-01-22,38,Feather River Parkway,grab,longitudinal,1.5,8.5,39.14563,-121.60586,28.2
 2024-01-22,37,Feather River Parkway,grab,longitudinal,1,8.5,39.14563,-121.60586,28.2
-2024-01-22,36,Herringer 24 HR,grab,longitudinal,10.8,10,39.315762,-121.624725,45.7
+2024-01-22,36,Herringer 24 HR,24 hour composite,index,10.8,10,39.315762,-121.624725,45.7
 2024-01-22,NA,Boyds,grab,longitudinal,NA,NA,39.057323,-121.610581,22.3
 2024-01-22,44,Gridley,grab,longitudinal,9,8.5,39.35784,-121.63604,50
-2024-01-28,59,Herringer 24 HR,grab,longitudinal,14.5,10.5,39.315762,-121.624725,45.7
-2024-01-28,58,Herringer 24 HR,grab,longitudinal,17.4,10.5,39.315762,-121.624725,45.7
-2024-01-28,57,Herringer 24 HR,grab,longitudinal,18.5,10.5,39.315762,-121.624725,45.7
+2024-01-28,59,Herringer 24 HR,24 hour composite,index,14.5,10.5,39.315762,-121.624725,45.7
+2024-01-28,58,Herringer 24 HR,24 hour composite,index,17.4,10.5,39.315762,-121.624725,45.7
+2024-01-28,57,Herringer 24 HR,24 hour composite,index,18.5,10.5,39.315762,-121.624725,45.7
 2024-02-04,22,Palm RRA,grab,index,4.2,10,39.408758,-121.623715,55.6
-2024-02-05,61,Herringer 24 HR,grab,longitudinal,4.4,10,39.315762,-121.624725,45.7
-2024-02-05,62,Herringer 24 HR,grab,longitudinal,3,10,39.315762,-121.624725,45.7
-2024-02-05,60,Herringer 24 HR,grab,longitudinal,2.9,10,39.315762,-121.624725,45.7
+2024-02-05,61,Herringer 24 HR,24 hour composite,index,4.4,10,39.315762,-121.624725,45.7
+2024-02-05,62,Herringer 24 HR,24 hour composite,index,3,10,39.315762,-121.624725,45.7
+2024-02-05,60,Herringer 24 HR,24 hour composite,index,2.9,10,39.315762,-121.624725,45.7
 2024-02-06,75,Vance,grab,longitudinal,4.5,9,39.451408,-121.639924,58
 2024-02-06,83,Eye,grab,longitudinal,2.3,9.5,39.45651,-121.6152,60.2
 2024-02-06,82,Eye,grab,longitudinal,3.6,9.5,39.45651,-121.6152,60.2
@@ -1591,12 +1591,12 @@ sample_date,bottle_number,water_sample_location,method,study_type,spores_l_cs_av
 2024-02-06,64,Boyds,grab,longitudinal,0.3,9,39.057323,-121.610581,22.3
 2024-02-06,72,Palm,grab,longitudinal,4.4,9,39.41095,-121.627492,55.6
 2024-02-06,78,Outlet TAO Hole,grab,longitudinal,0.5,9.5,39.454998,-121.636294,59
-2024-02-07,86,Eye 24 HR,grab,longitudinal,5.5,9,39.45651,-121.6152,60.2
-2024-02-07,84,Eye 24 HR,grab,longitudinal,5,9,39.45651,-121.6152,60.2
-2024-02-07,85,Eye 24 HR,grab,longitudinal,5.9,9,39.45651,-121.6152,60.2
-2024-02-11,87,Herringer 24 HR,grab,longitudinal,20.8,10,39.315762,-121.624725,45.7
-2024-02-11,88,Herringer 24 HR,grab,longitudinal,12.8,10,39.315762,-121.624725,45.7
-2024-02-11,89,Herringer 24 HR,grab,longitudinal,5.5,10,39.315762,-121.624725,45.7
+2024-02-07,86,Eye 24 HR,24 hour composite,index,5.5,9,39.45651,-121.6152,60.2
+2024-02-07,84,Eye 24 HR,24 hour composite,index,5,9,39.45651,-121.6152,60.2
+2024-02-07,85,Eye 24 HR,24 hour composite,index,5.9,9,39.45651,-121.6152,60.2
+2024-02-11,87,Herringer 24 HR,24 hour composite,index,20.8,10,39.315762,-121.624725,45.7
+2024-02-11,88,Herringer 24 HR,24 hour composite,index,12.8,10,39.315762,-121.624725,45.7
+2024-02-11,89,Herringer 24 HR,24 hour composite,index,5.5,10,39.315762,-121.624725,45.7
 2024-02-13,5,Eye 24 HR,24 hour composite,index,6.6,9.5,39.45651,-121.6152,60.2
 2024-02-13,1,Herringer 24 HR,24 hour composite,index,14.5,10,39.315762,-121.624725,45.7
 2024-02-13,2,Herringer 24 HR,24 hour composite,index,24.8,10,39.315762,-121.624725,45.7
@@ -1662,18 +1662,18 @@ sample_date,bottle_number,water_sample_location,method,study_type,spores_l_cs_av
 2024-04-02,201,Gridley,grab,longitudinal,3.4,13,39.35784,-121.63604,50
 2024-04-02,202,Gridley,grab,longitudinal,6.7,13,39.35784,-121.63604,50
 2024-04-02,195,Feather River Parkway,grab,longitudinal,8.7,14,39.14563,-121.60586,28.2
-2024-04-07,219,Herringer 24 HR,grab,longitudinal,5,10,39.315762,-121.624725,45.7
-2024-04-07,221,Herringer 24 HR,grab,longitudinal,5.4,10,39.315762,-121.624725,45.7
-2024-04-07,220,Herringer 24 HR,grab,longitudinal,6.6,10,39.315762,-121.624725,45.7
-2024-04-07,217,Eye 24 HR,grab,longitudinal,6.3,10.5,39.45651,-121.6152,60.2
-2024-04-07,216,Eye 24 HR,grab,longitudinal,6.5,10.5,39.45651,-121.6152,60.2
-2024-04-07,218,Eye 24 HR,grab,longitudinal,1.8,10.5,39.45651,-121.6152,60.2
-2024-04-14,226,Herringer 24 HR,grab,longitudinal,5.4,12,39.315762,-121.624725,45.7
-2024-04-14,227,Herringer 24 HR,grab,longitudinal,5.2,12,39.315762,-121.624725,45.7
-2024-04-14,225,Herringer 24 HR,grab,longitudinal,4.4,12,39.315762,-121.624725,45.7
-2024-04-14,224,Eye 24 HR,grab,longitudinal,4,12,39.45651,-121.6152,60.2
-2024-04-14,223,Eye 24 HR,grab,longitudinal,4,12,39.45651,-121.6152,60.2
-2024-04-14,222,Eye 24 HR,grab,longitudinal,3.1,12,39.45651,-121.6152,60.2
+2024-04-07,219,Herringer 24 HR,24 hour composite,index,5,10,39.315762,-121.624725,45.7
+2024-04-07,221,Herringer 24 HR,24 hour composite,index,5.4,10,39.315762,-121.624725,45.7
+2024-04-07,220,Herringer 24 HR,24 hour composite,index,6.6,10,39.315762,-121.624725,45.7
+2024-04-07,217,Eye 24 HR,24 hour composite,index,6.3,10.5,39.45651,-121.6152,60.2
+2024-04-07,216,Eye 24 HR,24 hour composite,index,6.5,10.5,39.45651,-121.6152,60.2
+2024-04-07,218,Eye 24 HR,24 hour composite,index,1.8,10.5,39.45651,-121.6152,60.2
+2024-04-14,226,Herringer 24 HR,24 hour composite,index,5.4,12,39.315762,-121.624725,45.7
+2024-04-14,227,Herringer 24 HR,24 hour composite,index,5.2,12,39.315762,-121.624725,45.7
+2024-04-14,225,Herringer 24 HR,24 hour composite,index,4.4,12,39.315762,-121.624725,45.7
+2024-04-14,224,Eye 24 HR,24 hour composite,index,4,12,39.45651,-121.6152,60.2
+2024-04-14,223,Eye 24 HR,24 hour composite,index,4,12,39.45651,-121.6152,60.2
+2024-04-14,222,Eye 24 HR,24 hour composite,index,3.1,12,39.45651,-121.6152,60.2
 2024-04-16,254,Outlet TAO Hole,grab,longitudinal,0.1,12,39.454998,-121.636294,59
 2024-04-16,250,Vance,grab,longitudinal,2.7,12,39.451408,-121.639924,58
 2024-04-16,247,Palm,grab,longitudinal,4.6,11.5,39.41095,-121.627492,55.6
@@ -1743,8 +1743,8 @@ sample_date,bottle_number,water_sample_location,method,study_type,spores_l_cs_av
 2024-02-19,188,Eye 24 HR,24 hour composite,index,1,10.5,39.45651,-121.6152,60.2
 2024-02-19,189,Eye 24 HR,24 hour composite,index,1.4,10.5,39.45651,-121.6152,60.2
 2024-02-19,187,Eye 24 HR,24 hour composite,index,0.6,10.5,39.45651,-121.6152,60.2
-2024-02-20,115,Herringer 24 HR,grab,longitudinal,3.4,10,39.315762,-121.624725,45.7
-2024-02-20,114,Herringer 24 HR,grab,longitudinal,1.1,10,39.315762,-121.624725,45.7
+2024-02-20,115,Herringer 24 HR,24 hour composite,index,3.4,10,39.315762,-121.624725,45.7
+2024-02-20,114,Herringer 24 HR,24 hour composite,index,1.1,10,39.315762,-121.624725,45.7
 2024-02-20,113,Eye,grab,longitudinal,1.6,9,39.45651,-121.6152,60.2
 2024-02-20,103,Palm,grab,longitudinal,1,9,39.41095,-121.627492,55.6
 2024-02-20,111,Eye,grab,longitudinal,4.6,9,39.45651,-121.6152,60.2
@@ -1755,7 +1755,7 @@ sample_date,bottle_number,water_sample_location,method,study_type,spores_l_cs_av
 2024-02-20,106,Vance,grab,longitudinal,1.6,9,39.451408,-121.639924,58
 2024-02-20,105,Vance,grab,longitudinal,2.2,9,39.451408,-121.639924,58
 2024-02-20,104,Palm,grab,longitudinal,0.7,9,39.41095,-121.627492,55.6
-2024-02-20,116,Herringer 24 HR,grab,longitudinal,3,10,39.315762,-121.624725,45.7
+2024-02-20,116,Herringer 24 HR,24 hour composite,index,3,10,39.315762,-121.624725,45.7
 2024-02-20,94,Feather River Parkway,grab,longitudinal,1.2,9.5,39.14563,-121.60586,28.2
 2024-02-20,102,Palm,grab,longitudinal,1.4,9,39.41095,-121.627492,55.6
 2024-02-20,112,Eye,grab,longitudinal,2.5,9,39.45651,-121.6152,60.2
@@ -1770,15 +1770,15 @@ sample_date,bottle_number,water_sample_location,method,study_type,spores_l_cs_av
 2024-02-20,100,Gridley,grab,longitudinal,1.4,9,39.35784,-121.63604,50
 2024-02-20,101,Gridley,grab,longitudinal,2.3,9,39.35784,-121.63604,50
 2024-02-20,92,Boyds,grab,longitudinal,2.1,9,39.057323,-121.610581,22.3
-2024-02-25,119,Herringer 24 HR,grab,longitudinal,2.4,NA,39.315762,-121.624725,45.7
-2024-02-25,117,Herringer 24 HR,grab,longitudinal,1.9,NA,39.315762,-121.624725,45.7
-2024-02-25,118,Herringer 24 HR,grab,longitudinal,1.7,NA,39.315762,-121.624725,45.7
-2024-03-03,122,Herringer 24 HR,grab,longitudinal,1.5,8,39.315762,-121.624725,45.7
-2024-03-03,120,Herringer 24 HR,grab,longitudinal,1.6,8,39.315762,-121.624725,45.7
-2024-03-03,121,Herringer 24 HR,grab,longitudinal,2,8,39.315762,-121.624725,45.7
-2024-03-04,123,Eye 24 HR,grab,longitudinal,1.3,NA,39.45651,-121.6152,60.2
-2024-03-04,124,Herringer 24 HR,grab,longitudinal,0.9,NA,39.315762,-121.624725,45.7
-2024-03-04,125,Herringer 24 HR,grab,longitudinal,0.8,NA,39.315762,-121.624725,45.7
+2024-02-25,119,Herringer 24 HR,24 hour composite,index,2.4,NA,39.315762,-121.624725,45.7
+2024-02-25,117,Herringer 24 HR,24 hour composite,index,1.9,NA,39.315762,-121.624725,45.7
+2024-02-25,118,Herringer 24 HR,24 hour composite,index,1.7,NA,39.315762,-121.624725,45.7
+2024-03-03,122,Herringer 24 HR,24 hour composite,index,1.5,8,39.315762,-121.624725,45.7
+2024-03-03,120,Herringer 24 HR,24 hour composite,index,1.6,8,39.315762,-121.624725,45.7
+2024-03-03,121,Herringer 24 HR,24 hour composite,index,2,8,39.315762,-121.624725,45.7
+2024-03-04,123,Eye 24 HR,24 hour composite,index,1.3,NA,39.45651,-121.6152,60.2
+2024-03-04,124,Herringer 24 HR,24 hour composite,index,0.9,NA,39.315762,-121.624725,45.7
+2024-03-04,125,Herringer 24 HR,24 hour composite,index,0.8,NA,39.315762,-121.624725,45.7
 2024-03-08,145,Outlet TAO Hole,grab,longitudinal,0.6,10,39.454998,-121.636294,59
 2024-03-08,139,Palm,grab,longitudinal,1.4,10,39.41095,-121.627492,55.6
 2024-03-08,140,Palm,grab,longitudinal,1.7,10,39.41095,-121.627492,55.6
@@ -1803,12 +1803,12 @@ sample_date,bottle_number,water_sample_location,method,study_type,spores_l_cs_av
 2024-03-08,127,Boyds,grab,longitudinal,2.5,10,39.057323,-121.610581,22.3
 2024-03-08,126,Boyds,grab,longitudinal,1.7,10,39.057323,-121.610581,22.3
 2024-03-08,137,Gridley,grab,longitudinal,0.4,10,39.35784,-121.63604,50
-2024-03-10,151,Herringer 24 HR,grab,longitudinal,3.1,8,39.315762,-121.624725,45.7
-2024-03-10,152,Herringer 24 HR,grab,longitudinal,1.1,8,39.315762,-121.624725,45.7
-2024-03-10,150,Herringer 24 HR,grab,longitudinal,1.4,8,39.315762,-121.624725,45.7
-2024-03-17,154,Herringer 24 HR,grab,longitudinal,1.7,9,39.315762,-121.624725,45.7
-2024-03-17,155,Herringer 24 HR,grab,longitudinal,2.9,9,39.315762,-121.624725,45.7
-2024-03-17,153,Herringer 24 HR,grab,longitudinal,1.6,9,39.315762,-121.624725,45.7
+2024-03-10,151,Herringer 24 HR,24 hour composite,index,3.1,8,39.315762,-121.624725,45.7
+2024-03-10,152,Herringer 24 HR,24 hour composite,index,1.1,8,39.315762,-121.624725,45.7
+2024-03-10,150,Herringer 24 HR,24 hour composite,index,1.4,8,39.315762,-121.624725,45.7
+2024-03-17,154,Herringer 24 HR,24 hour composite,index,1.7,9,39.315762,-121.624725,45.7
+2024-03-17,155,Herringer 24 HR,24 hour composite,index,2.9,9,39.315762,-121.624725,45.7
+2024-03-17,153,Herringer 24 HR,24 hour composite,index,1.6,9,39.315762,-121.624725,45.7
 2024-03-21,175,Outlet TAO Hole,grab,longitudinal,0.5,13,39.454998,-121.636294,59
 2024-03-21,170,Palm,grab,longitudinal,0.5,13,39.41095,-121.627492,55.6
 2024-03-21,171,Vance,grab,longitudinal,0.8,13,39.451408,-121.639924,58
@@ -1833,33 +1833,33 @@ sample_date,bottle_number,water_sample_location,method,study_type,spores_l_cs_av
 2024-03-21,165,Gridley,grab,longitudinal,2.4,12.5,39.35784,-121.63604,50
 2024-03-21,166,Gridley,grab,longitudinal,1.1,12.5,39.35784,-121.63604,50
 2024-03-21,167,Gridley,grab,longitudinal,0.3,12.5,39.35784,-121.63604,50
-2024-03-25,180,Eye 24 HR,grab,longitudinal,0.7,11,39.45651,-121.6152,60.2
-2024-03-25,181,Eye 24 HR,grab,longitudinal,1.5,11,39.45651,-121.6152,60.2
-2024-03-25,182,Eye 24 HR,grab,longitudinal,2.2,11,39.45651,-121.6152,60.2
-2024-03-25,183,Herringer 24 HR,grab,longitudinal,1,9,39.315762,-121.624725,45.7
-2024-03-25,184,Herringer 24 HR,grab,longitudinal,2.3,9,39.315762,-121.624725,45.7
-2024-03-25,185,Herringer 24 HR,grab,longitudinal,1.2,9,39.315762,-121.624725,45.7
-2024-03-31,191,Eye 24 HR,grab,longitudinal,0.7,12,39.45651,-121.6152,60.2
-2024-03-31,189,Eye 24 HR,grab,longitudinal,1.3,12,39.45651,-121.6152,60.2
-2024-03-31,188,Herringer 24 HR,grab,longitudinal,0.9,10,39.315762,-121.624725,45.7
-2024-03-31,186,Herringer 24 HR,grab,longitudinal,2.3,10,39.315762,-121.624725,45.7
-2024-03-31,190,Eye 24 HR,grab,longitudinal,1.8,12,39.45651,-121.6152,60.2
-2024-03-31,187,Herringer 24 HR,grab,longitudinal,1.1,10,39.315762,-121.624725,45.7
-2024-04-21,258,Herringer 24 HR,grab,longitudinal,7.7,13,39.315762,-121.624725,45.7
-2024-04-21,259,Herringer 24 HR,grab,longitudinal,7.5,13,39.315762,-121.624725,45.7
-2024-04-21,260,Herringer 24 HR,grab,longitudinal,6.2,13,39.315762,-121.624725,45.7
-2024-04-23,261,Eye 24 HR,grab,longitudinal,0.7,13.5,39.45651,-121.6152,60.2
-2024-04-23,262,Eye 24 HR,grab,longitudinal,3.5,13.5,39.45651,-121.6152,60.2
-2024-04-23,263,Eye 24 HR,grab,longitudinal,0.8,13.5,39.45651,-121.6152,60.2
+2024-03-25,180,Eye 24 HR,24 hour composite,index,0.7,11,39.45651,-121.6152,60.2
+2024-03-25,181,Eye 24 HR,24 hour composite,index,1.5,11,39.45651,-121.6152,60.2
+2024-03-25,182,Eye 24 HR,24 hour composite,index,2.2,11,39.45651,-121.6152,60.2
+2024-03-25,183,Herringer 24 HR,24 hour composite,index,1,9,39.315762,-121.624725,45.7
+2024-03-25,184,Herringer 24 HR,24 hour composite,index,2.3,9,39.315762,-121.624725,45.7
+2024-03-25,185,Herringer 24 HR,24 hour composite,index,1.2,9,39.315762,-121.624725,45.7
+2024-03-31,191,Eye 24 HR,24 hour composite,index,0.7,12,39.45651,-121.6152,60.2
+2024-03-31,189,Eye 24 HR,24 hour composite,index,1.3,12,39.45651,-121.6152,60.2
+2024-03-31,188,Herringer 24 HR,24 hour composite,index,0.9,10,39.315762,-121.624725,45.7
+2024-03-31,186,Herringer 24 HR,24 hour composite,index,2.3,10,39.315762,-121.624725,45.7
+2024-03-31,190,Eye 24 HR,24 hour composite,index,1.8,12,39.45651,-121.6152,60.2
+2024-03-31,187,Herringer 24 HR,24 hour composite,index,1.1,10,39.315762,-121.624725,45.7
+2024-04-21,258,Herringer 24 HR,24 hour composite,index,7.7,13,39.315762,-121.624725,45.7
+2024-04-21,259,Herringer 24 HR,24 hour composite,index,7.5,13,39.315762,-121.624725,45.7
+2024-04-21,260,Herringer 24 HR,24 hour composite,index,6.2,13,39.315762,-121.624725,45.7
+2024-04-23,261,Eye 24 HR,24 hour composite,index,0.7,13.5,39.45651,-121.6152,60.2
+2024-04-23,262,Eye 24 HR,24 hour composite,index,3.5,13.5,39.45651,-121.6152,60.2
+2024-04-23,263,Eye 24 HR,24 hour composite,index,0.8,13.5,39.45651,-121.6152,60.2
 2024-04-24,266,Boyds,grab,longitudinal,1,12.5,39.057323,-121.610581,22.3
 2024-04-24,264,Boyds,grab,longitudinal,1.4,12.5,39.057323,-121.610581,22.3
 2024-04-24,265,Boyds,grab,longitudinal,2,12.5,39.057323,-121.610581,22.3
 2024-04-25,269,Gridley,grab,longitudinal,6.2,15,39.35784,-121.63604,50
 2024-04-25,267,Gridley,grab,longitudinal,3.9,15,39.35784,-121.63604,50
 2024-04-25,268,Gridley,grab,longitudinal,6.9,15,39.35784,-121.63604,50
-2024-04-29,275,Eye 24 HR,grab,longitudinal,1.4,14,39.45651,-121.6152,60.2
-2024-04-29,270,Herringer 24 HR,grab,longitudinal,7.4,10,39.315762,-121.624725,45.7
-2024-04-29,271,Herringer 24 HR,grab,longitudinal,3,10,39.315762,-121.624725,45.7
-2024-04-29,272,Herringer 24 HR,grab,longitudinal,6.1,10,39.315762,-121.624725,45.7
-2024-04-29,273,Eye 24 HR,grab,longitudinal,0.6,14,39.45651,-121.6152,60.2
-2024-04-29,274,Eye 24 HR,grab,longitudinal,1.5,14,39.45651,-121.6152,60.2
+2024-04-29,275,Eye 24 HR,24 hour composite,index,1.4,14,39.45651,-121.6152,60.2
+2024-04-29,270,Herringer 24 HR,24 hour composite,index,7.4,10,39.315762,-121.624725,45.7
+2024-04-29,271,Herringer 24 HR,24 hour composite,index,3,10,39.315762,-121.624725,45.7
+2024-04-29,272,Herringer 24 HR,24 hour composite,index,6.1,10,39.315762,-121.624725,45.7
+2024-04-29,273,Eye 24 HR,24 hour composite,index,0.6,14,39.45651,-121.6152,60.2
+2024-04-29,274,Eye 24 HR,24 hour composite,index,1.5,14,39.45651,-121.6152,60.2
