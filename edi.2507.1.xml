@@ -39,7 +39,7 @@
       <electronicMailAddress>Kassie.Henley@water.ca.gov</electronicMailAddress>
       <role>reviewer</role>
     </associatedParty>
-    <pubDate>2026-12-18</pubDate>
+    <pubDate>2026-12-23</pubDate>
     <abstract>
       <para>
     The California Department of Water Resources (DWR) collected water
@@ -248,18 +248,13 @@
           <attributeLabel>pathogen</attributeLabel>
           <attributeDefinition>Unique identifier assigned to each sample bottle</attributeDefinition>
           <measurementScale>
-            <ratio>
-              <unit>
-                <customUnit>bottle number</customUnit>
-              </unit>
-              <numericDomain>
-                <numberType>real</numberType>
-                <bounds>
-                  <minimum exclusive="false">1</minimum>
-                  <maximum exclusive="false">309</maximum>
-                </bounds>
-              </numericDomain>
-            </ratio>
+            <nominal>
+              <nonNumericDomain>
+                <textDomain>
+                  <definition>Unique identifier assigned to each sample bottle</definition>
+                </textDomain>
+              </nonNumericDomain>
+            </nominal>
           </measurementScale>
         </attribute>
         <attribute>
@@ -279,15 +274,15 @@
         <attribute>
           <attributeName>method</attributeName>
           <attributeLabel>pathogen</attributeLabel>
-          <attributeDefinition>Method used to collect the water sample. Levels (grab, seine, 24 hour composite)</attributeDefinition>
+          <attributeDefinition>Method used to collect the water sample. Levels (grab, 24 hour composite)</attributeDefinition>
           <measurementScale>
-            <ordinal>
+            <nominal>
               <nonNumericDomain>
                 <textDomain>
-                  <definition>Method used to collect the water sample. Levels (grab, seine, 24 hour composite)</definition>
+                  <definition>Method used to collect the water sample. Levels (grab, 24 hour composite)</definition>
                 </textDomain>
               </nonNumericDomain>
-            </ordinal>
+            </nominal>
           </measurementScale>
         </attribute>
         <attribute>
@@ -295,13 +290,13 @@
           <attributeLabel>pathogen</attributeLabel>
           <attributeDefinition>Type or name of the study under which the sample was collected. Levels (index, longitudinal, sentinel, beach seine)</attributeDefinition>
           <measurementScale>
-            <ordinal>
+            <nominal>
               <nonNumericDomain>
                 <textDomain>
                   <definition>Type or name of the study under which the sample was collected. Levels (index, longitudinal, sentinel, beach seine)</definition>
                 </textDomain>
               </nonNumericDomain>
-            </ordinal>
+            </nominal>
           </measurementScale>
         </attribute>
         <attribute>
