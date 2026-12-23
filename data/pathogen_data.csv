@@ -1113,9 +1113,9 @@ sample_date,bottle_number,water_sample_location,method,study_type,spores_l_cs_av
 2021-03-17,66,Riverbend,grab,longitudinal,0,11,39.504907,-121.578156,65
 2021-03-17,35,Herringer 24 HR,24 hour composite,index,176.66,11,39.315762,-121.624725,45.7
 2021-03-17,36,Herringer 24 HR,24 hour composite,index,65.07,11,39.315762,-121.624725,45.7
-2021-03-17,37,Star Bend,seine,index,22.78,11.5,39.009777,-121.580958,18
-2021-03-17,38,Star Bend,seine,index,26.75,11.5,39.009777,-121.580958,18
-2021-03-17,39,Star Bend,seine,index,39.95,11.5,39.009777,-121.580958,18
+2021-03-17,37,Star Bend,grab,index,22.78,11.5,39.009777,-121.580958,18
+2021-03-17,38,Star Bend,grab,index,26.75,11.5,39.009777,-121.580958,18
+2021-03-17,39,Star Bend,grab,index,39.95,11.5,39.009777,-121.580958,18
 2021-03-17,47,Live Oak,grab,longitudinal,8.12,11.5,39.27305,-121.63153,41.5
 2021-03-17,57,Vance East,grab,longitudinal,9.44,11,39.450306,-121.639056,58
 2021-03-17,65,Riverbend,grab,longitudinal,0,11,39.504907,-121.578156,65
@@ -1146,9 +1146,9 @@ sample_date,bottle_number,water_sample_location,method,study_type,spores_l_cs_av
 2021-03-29,80,Herringer 24 HR,24 hour composite,index,105.62,13.5,39.315762,-121.624725,45.7
 2021-03-29,79,Herringer 24 HR,24 hour composite,index,73.55,13.5,39.315762,-121.624725,45.7
 2021-03-29,76,Eye 24 HR,24 hour composite,index,0.39,11,39.45651,-121.6152,60.2
-2021-03-29,75,Star Bend,seine,index,24.12,NA,39.009777,-121.580958,18
-2021-03-29,74,Star Bend,seine,index,25.23,NA,39.009777,-121.580958,18
-2021-03-29,73,Star Bend,seine,index,23.05,NA,39.009777,-121.580958,18
+2021-03-29,75,Star Bend,grab,index,24.12,NA,39.009777,-121.580958,18
+2021-03-29,74,Star Bend,grab,index,25.23,NA,39.009777,-121.580958,18
+2021-03-29,73,Star Bend,grab,index,23.05,NA,39.009777,-121.580958,18
 2021-03-29,77,Eye 24 HR,24 hour composite,index,9.22,11,39.45651,-121.6152,60.2
 2021-04-01,82,Boyds,grab,index,37.85,14.5,39.057323,-121.610581,22.3
 2021-04-01,83,Boyds,grab,index,27.78,14.5,39.057323,-121.610581,22.3

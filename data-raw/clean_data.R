@@ -11,8 +11,9 @@ raw_data <- read_excel("data-raw/CshastaWaterSamples_v2.xlsx") |>
 # process/clean data ---------------------------------------------------
 pathogen_data_clean <- raw_data |>
   select(- site_name, -comments, -sample_name,-time, -turbidity) |>
+  mutate(method = tolower(method)) |>
   mutate(sample_date = as.Date(sample_date),
-         method = case_when(method == "24 hr Composite" ~ "24 hour composite",
+         method = case_when(method == "24 hr composite" ~ "24 hour composite",
                             method == "seine" ~ "grab",
                             TRUE ~ tolower(method)),
          study_type = case_when(study_type == "Index" ~ "index",
@@ -23,7 +24,8 @@ pathogen_data_clean <- raw_data |>
                             TRUE ~ method),
          # study_type = case_when(method == "24 hour composite" ~ "index",
          #                        TRUE ~ study_type),
-         spores_l_cs_average = round(spores_l_cs_average, 2)) |>
+         spores_l_cs_average = round(spores_l_cs_average, 2),
+         bottle_number = as.character(bottle_number)) |>
 
   rename(latitude = unique_locations_water_latitude,
          longitude = unique_locations_water_longitude) |>
